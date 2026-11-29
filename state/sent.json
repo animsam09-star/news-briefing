@@ -2,126 +2,6 @@
  "_comment": "슬롯 간 중복 발송 차단용 발송 이력. scripts/record_sent.py가 매 발송 후 갱신하고, 다음 슬롯의 collect.py가 읽어 같은 기사를 수집 단계에서 제외한다. 최근 96시간분만 보존.",
  "sent": [
   {
-   "slot": "evening",
-   "sent_kst": "2026-11-25 21:45",
-   "title": "서울시·국토부, 정비사업 규제완화 놓고 '장외 공방'(종합)",
-   "url": "https://n.news.naver.com/mnews/article/001/0016463849?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-11-25 21:45",
-   "title": "LH, 2030년까지 공공주택 50만호 착공…민간참여 8배 확대",
-   "url": "https://n.news.naver.com/mnews/article/081/0003703210?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-11-25 21:45",
-   "title": "코람코자산신탁, 3분기 누적 순이익 490억원…전년比 2배",
-   "url": "https://www.sedaily.com/article/20119001?ref=naver"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-11-25 21:45",
-   "title": "한신공영, 건설 불황에도 수익성 개선…순이익 67% 증가",
-   "url": "https://www.mk.co.kr/article/12218120"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-11-25 21:45",
-   "title": "재무구조 개선 성과…롯데 '월드타워' 담보 해지",
-   "url": "https://n.news.naver.com/mnews/article/658/0000162304?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-11-25 21:45",
-   "title": "서울 청약자 10명 중 8명, 60㎡ 이하 소형에 몰려",
-   "url": "https://www.sedaily.com/article/20118858?ref=naver"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-11-25 21:45",
-   "title": "집값 뛴 강북·반도체벨트, 공시가 동결에도 내년 보유세 '껑충'",
-   "url": "https://n.news.naver.com/mnews/article/029/0003061085?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-11-25 21:45",
-   "title": "'물류센터 최대어' 아레나스 양지 거래 종결… '임차인' CJ대한통운도 코람코에 1000억원 베팅",
-   "url": "https://biz.chosun.com/stock/market_trend/2026/11/25/LCPQNFCQJ5C2HDL2IJHZDXY2VI/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-11-25 21:45",
-   "title": "서울역 뒤편 '낡은 동네'의 반전…아파트 1만7천가구에 철길도 지하로",
-   "url": "https://www.mk.co.kr/article/12218619"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-11-25 21:45",
-   "title": "글로벌 AIDC 공급난… \"한국에 거점 유치할 기회\"",
-   "url": "https://www.fnnews.com/news/202611251807316756"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-11-25 21:45",
-   "title": "[단독] \"現10조 증안펀드 100조로 키우자\"",
-   "url": "https://www.mk.co.kr/article/12218454"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-11-25 21:45",
-   "title": "지방금융 새 수익원…캐피털의 재발견",
-   "url": "https://www.mk.co.kr/article/12214633"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-11-25 21:45",
-   "title": "1조 증자 이어 공모채까지…우리투자증권, 조달 창구 넓혀 IB 키운다",
-   "url": "https://n.news.naver.com/mnews/article/629/0000555445?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-11-25 21:45",
-   "title": "후순위채 발행 나선 KB손보, 킥스 비율 끌어올린다",
-   "url": "https://n.news.naver.com/mnews/article/648/0000052976?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-11-25 21:45",
-   "title": "이재근 KB금융 신임 회장 \"글로벌 선도 플랫폼 도약\"",
-   "url": "https://sports.donga.com/economy/article/all/20261125/135085124/1"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-11-25 21:45",
-   "title": "한국투자저축은행 8.6만명 개인정보 유출…업권 최대 규모",
-   "url": "https://n.news.naver.com/mnews/article/079/0004213929?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-11-25 21:45",
-   "title": "빗썸 해킹 피해 더 컸다…보름 넘게 뚫리고도 몰랐다",
-   "url": "https://www.fnnews.com/news/202611252106063665"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-11-25 21:45",
-   "title": "반토막 증시에… 정기예금 두달새 41兆 '쑥'",
-   "url": "https://www.fnnews.com/news/202611251804458628"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-11-25 21:45",
-   "title": "'전환금융 대출 이렇게...' 금융당국 160쪽 짜리 실무지침 발표",
-   "url": "https://www.fnnews.com/news/202611251643230357"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-11-25 21:45",
-   "title": "호반그룹 한진칼 최대주주 등극에도…대한항공 \"지배구조 우려 없어\"",
-   "url": "https://n.news.naver.com/mnews/article/138/0002249939?sid=101"
-  },
-  {
    "slot": "morning",
    "sent_kst": "2026-11-26 06:37",
    "title": "세법 막판 조율 진통…종부세 ‘실거주 우대’ 고수하나, 전기차 세액공...",
@@ -1428,7 +1308,127 @@
    "sent_kst": "2026-11-29 14:54",
    "title": "\"반도체 초호황이라는데\"… 추가 소득 576조원 중 가계 몫은 7%뿐",
    "url": "https://n.news.naver.com/mnews/article/081/0003704153?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-11-29 21:47",
+   "title": "강남 3구 집값 일제히 하락…이 대통령, 폭락 대비 공공매입 검토",
+   "url": "https://n.news.naver.com/mnews/article/081/0003704208?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-11-29 21:47",
+   "title": "도심 공공주택 높이 2배까지 규제 완화",
+   "url": "https://www.fnnews.com/news/202611291807547026"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-11-29 21:47",
+   "title": "종부세 1주택자 53% 쑥… \"2027년 부담 더 확대\"",
+   "url": "https://n.news.naver.com/mnews/article/022/0004179015?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-11-29 21:47",
+   "title": "대출 연체發 임의경매, 강남서 2배 늘었다",
+   "url": "https://www.sedaily.com/article/20120327?ref=naver"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-11-29 21:47",
+   "title": "부산 주택 인·허가 68% 급감… 준공 후 미분양 2455가구",
+   "url": "https://www.kmib.co.kr/article/20261129501362"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-11-29 21:47",
+   "title": "도시재생 구상부터 주거·일자리 함께 설계…주민 이탈 막는다",
+   "url": "https://n.news.naver.com/mnews/article/658/0000162592?sid=102"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-11-29 21:47",
+   "title": "\"분담금 최대 6년 유예\"…수주전 무기된 금융지원",
+   "url": "https://www.sedaily.com/article/20120335?ref=naver"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-11-29 21:47",
+   "title": "LH, 반도체 팹 2km에 공공재개발 본격 추진…신속한 주택공급 가능할까",
+   "url": "https://n.news.naver.com/mnews/article/660/0000122467?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-11-29 21:47",
+   "title": "오산 건설현장서 잇단 근로자 사망…원·하청 현장소장 집행유예",
+   "url": "https://n.news.naver.com/mnews/article/666/0000134243?sid=102"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-11-29 21:47",
+   "title": "\"매물 쌓이고 거래량 확 줄어\" 고평가된 집값 수십억씩 하락",
+   "url": "https://www.mk.co.kr/article/12221191"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-11-29 21:47",
+   "title": "4대 시중은행 수장, 이번주 모두 결정",
+   "url": "https://www.hankyung.com/article/2026112972611"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-11-29 21:47",
+   "title": "李대통령 \"김용범 위원장에 자본시장 개혁 전권 위임\"…KRX 이사장직도 제안",
+   "url": "https://view.asiae.co.kr/article/2026112917271141812"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-11-29 21:47",
+   "title": "금융권, 10조7600억 증안펀드 자금 납입 결정…20조 확대도 검토",
+   "url": "https://n.news.naver.com/mnews/article/016/0002730017?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-11-29 21:47",
+   "title": "가계부채 'GDP 대비 80%' 4년 조기달성 했지만..고위험 주담대 더 조인다",
+   "url": "https://n.news.naver.com/mnews/article/008/0005447936?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-11-29 21:47",
+   "title": "[단독] 집값 7% 이상 오르면 주담대 많은 은행, 자본부담 최대 1% 늘린다",
+   "url": "https://n.news.naver.com/mnews/article/008/0005447935?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-11-29 21:47",
+   "title": "금감원, 국내주식 ELS 손실 위험 점검… 실손보험 부당승환도 감독",
+   "url": "https://biz.chosun.com/stock/finance/2026/11/29/UGZGUMWV5JDU7OILO6EYTRZTOI/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-11-29 21:47",
+   "title": "[단독] 정무위 82.6% '반대·신중'·찬성은 '0명'…디지털자산기본법 수정 불가피",
+   "url": "https://n.news.naver.com/mnews/article/008/0005447913?sid=100"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-11-29 21:47",
+   "title": "미래에셋증권, 회사채 토큰증권 발행 추진…내년 2월 상용화",
+   "url": "https://www.g-enews.com/view.php?ud=202611292012525303153ddfb15a_1"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-11-29 21:47",
+   "title": "생보·손보 협회장 인선 '감감무소식'... 정관상 차기 회장 선출 기한 없어",
+   "url": "https://www.fnnews.com/news/202611291823397096"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-11-29 21:47",
+   "title": "보험사 '변호사 연결' 특약, 형사고발 위기",
+   "url": "https://www.fnnews.com/news/202611291823367072"
   }
  ],
- "updated_kst": "2026-11-29 14:54"
+ "updated_kst": "2026-11-29 21:47"
 }
