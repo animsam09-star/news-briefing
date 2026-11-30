@@ -1422,7 +1422,121 @@
    "sent_kst": "2026-11-30 21:47",
    "title": "\"수수료 깎고 전문가도 붙여드릴게요\"…퇴직연금 5조 뺏긴 은행, 방어전 치열",
    "url": "https://n.news.naver.com/mnews/article/081/0003704638?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-01 06:30",
+   "title": "[오늘 부동산] 서울 주택 인허가 늘었지만 준공은 줄었다…공급난 여전",
+   "url": "https://n.news.naver.com/mnews/article/119/0003161198?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-01 06:30",
+   "title": "2년새 47조 줄였지만… 부동산 PF 속으로 곪는다",
+   "url": "https://n.news.naver.com/mnews/article/023/0004012621?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-01 06:30",
+   "title": "서울 전월세 거래 70%가 월세… 1~10월 작년보다 5.8%P 늘어",
+   "url": "https://www.donga.com/news/Economy/article/all/20261130/135117790/2"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-01 06:30",
+   "title": "공공임대·월세 지원 확대…‘고공행진’ 전월세 잡을까",
+   "url": "https://www.hani.co.kr/arti/economy/economy_general/1289860.html"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-01 06:30",
+   "title": "“세금 낼 바엔 고급화”…재초환 폭탄에 공사비 빗장 풀린다",
+   "url": "https://n.news.naver.com/mnews/article/029/0003062019?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-01 06:30",
+   "title": "갱신 만기·정비사업 이주… 내년 서울 전월세 시장 ‘먹구름’",
+   "url": "https://www.kmib.co.kr/article/20261130501742"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-01 06:30",
+   "title": "2028년 ‘절벽’ 지나 2030년대 입주 몰린다…향후 20년 서울 공급 대해부 [손품100]",
+   "url": "https://www.mk.co.kr/article/12222102"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-01 06:30",
+   "title": "거래 정체… 매물 쌓이는 서울 아파트",
+   "url": "https://n.news.naver.com/mnews/article/022/0004179403?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-01 06:30",
+   "title": "고도제한에 막힌 공공재개발… 정부, 임대주택 매입가 올려 숨통 틔운다",
+   "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/01/K5DM34QDAJESNFUUMJAC5AXM7U/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-01 06:30",
+   "title": "李대통령 ‘전권’ 준 자본시장 개혁 수장, 왜 ‘메리츠 김용범’?",
+   "url": "https://n.news.naver.com/mnews/article/079/0004215478?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-01 06:30",
+   "title": "10월 기업 직접금융 조달액 33.5조원…주식·회사채 모두 증가",
+   "url": "https://n.news.naver.com/mnews/article/029/0003062021?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-01 06:30",
+   "title": "시장 변동성 확대에 우량물·단기자금 수요↑…은행채·ABS 발행 급증",
+   "url": "https://n.news.naver.com/mnews/article/008/0005448637?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-01 06:30",
+   "title": "우체국 해킹에 고객 73만명 개인정보 유출",
+   "url": "https://www.donga.com/news/Economy/article/all/20261201/135118945/2"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-01 06:30",
+   "title": "정부, ‘갚을 능력’ 첫 심사… 15만명 빚 2.3조 탕감",
+   "url": "https://www.kmib.co.kr/article/20261130501736"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-01 06:30",
+   "title": "퇴출 공포에서 한시름 놓은 SW업계, 상장규정 개편에 반색",
+   "url": "https://n.news.naver.com/mnews/article/138/0002250418?sid=105"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-01 06:30",
+   "title": "‘투자손익 쇼크’ 보험사, 연말도 불안…커지는 금리변동성에 ALM관리 시험대",
+   "url": "https://www.news1.kr/finance/insurance-card/6371008"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-01 06:30",
+   "title": "인뱅 3사 순익 20% ‘껑충’…일회성이익에 은행별 희비",
+   "url": "https://n.news.naver.com/mnews/article/008/0005448654?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-01 06:30",
+   "title": "SK, 에코플랜트 지분 인수 막바지…총 2.3조 투입",
+   "url": "https://www.sedaily.com/article/20120888?ref=naver"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-01 06:30",
+   "title": "제도권 들어오는 코인 마켓메이커, 해외 업체도 韓 시장 눈독",
+   "url": "https://www.news1.kr/finance/blockchain-fintech/6370883"
   }
  ],
- "updated_kst": "2026-11-30 21:47"
+ "updated_kst": "2026-12-01 06:30"
 }
