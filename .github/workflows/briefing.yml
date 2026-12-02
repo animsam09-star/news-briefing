@@ -47,27 +47,46 @@ jobs:
           echo "slot=$SLOT" >> "$GITHUB_OUTPUT"
           echo "선택된 슬롯: $SLOT"
 
-      # 지연 도착한 schedule 실행이 dispatch가 이미 보낸 슬롯을 또 보내지 않게 한다.
-      #
-      # 조회 창은 20시간. 처음에는 6시간이었는데 2026-10-06~07 이틀 연속으로 cron 지연이
-      # 6시간을 넘겨(afternoon +6h17m, evening +6h26m) 가드를 빠져나갔다. evening 쪽은
-      # 그대로 발송까지 가서 04:26 KST 에 같은 브리핑이 한 번 더 갔다.
-      # 같은 슬롯은 하루 1회뿐이고 다음 날 같은 슬롯까지 24시간이 비므로, 창을 20시간으로
-      # 넓혀도 "어제 발송을 보고 오늘 것을 생략하는" 일은 생기지 않는다. 반대로 외부
-      # 스케줄러가 죽어 dispatch 가 없으면 20시간 안에 성공 기록이 없으니 백업은 그대로 돈다.
-      # 가드가 생략시킨 실행의 displayTitle 은 "briefing <cron>" 이라 아래 필터(= "briefing
-      # <slot>", dispatch 전용)에 걸리지 않는다 — 생략 기록을 발송 기록으로 오인할 여지는 없다.
-      #
-      # 조회 실패 시에는 발송하는 쪽으로 폴백(미발송보다 중복이 낫다).
-      - name: 중복 발송 가드 (schedule 전용)
+      # 지연 도착한 schedule 실행이 dispatch가 이미 보낸 슬롯을 또 보내거나,
+      # 엉뚱한 시간대에 발송하지 않게 한다.
+      # 이력: 고정 조회 창 6시간 → 20시간(2026-10-07, cron 지연 +6h26m 중복 발송) →
+      # 슬롯 정시 기준 창 + 4시간 지연 상한(2026-12-03, midmorning cron +21h18m가
+      # 07:18 KST에 '10시 뉴스'를 한 번 더 보냄).
+      - name: 중복·지연 발송 가드 (schedule 전용)
         id: guard
         if: github.event_name == 'schedule'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           SLOT="${{ steps.slot.outputs.slot }}"
-          CUTOFF=$(date -u -d '20 hours ago' '+%Y-%m-%dT%H:%M:%S+00:00')
-          # -L 기본값이 20이라, 창을 넓힌 만큼 잘려서 발송 기록을 놓치지 않게 올려 둔다.
+          # 이 슬롯의 원래 발송 시각(UTC). GitHub cron은 일찍 오는 일은 없으므로
+          # "지금 이전의 가장 최근 정시"가 이 실행이 맡은 정시다.
+          case "$SLOT" in
+            morning)    HM="21:20" ;;
+            midmorning) HM="01:00" ;;
+            afternoon)  HM="05:40" ;;
+            evening)    HM="12:30" ;;
+          esac
+          NOW=$(date -u +%s)
+          SLOT_TS=$(date -u -d "today $HM" +%s)
+          [ "$SLOT_TS" -gt "$NOW" ] && SLOT_TS=$(date -u -d "yesterday $HM" +%s)
+          LATE_MIN=$(( (NOW - SLOT_TS) / 60 ))
+          echo "슬롯 $SLOT 정시 $(date -u -d @$SLOT_TS '+%F %R') UTC, 지연 ${LATE_MIN}분"
+
+          # (1) 지연 상한 — 2026-12-02 midmorning cron이 21시간 늦게 와서 07:18 KST에
+          #     '10시 뉴스'가 한 번 더 나갔다(20시간 고정 창을 빠져나감). 4시간 넘게 늦은
+          #     백업은 시간대가 맞지 않으므로 보내지 않는다.
+          if [ "$LATE_MIN" -gt 240 ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "정시보다 ${LATE_MIN}분 늦음 — 지연 스케줄 실행 생략"
+            exit 0
+          fi
+
+          # (2) 중복 — 조회 창을 고정 20시간이 아니라 '이 슬롯 정시 30분 전'부터로 잡는다.
+          #     가드가 생략시킨 실행의 displayTitle 은 "briefing <cron>" 이라 아래 필터
+          #     (= "briefing <slot>", dispatch 전용)에 걸리지 않는다.
+          #     조회 실패 시에는 발송하는 쪽으로 폴백(미발송보다 중복이 낫다).
+          CUTOFF=$(date -u -d @$((SLOT_TS - 1800)) '+%Y-%m-%dT%H:%M:%S+00:00')
           DONE=$(gh run list -R "$GITHUB_REPOSITORY" -w briefing.yml -L 100 \
             --created ">=$CUTOFF" --json displayTitle,status,conclusion \
             -q "[.[] | select(.displayTitle == \"briefing $SLOT\")
