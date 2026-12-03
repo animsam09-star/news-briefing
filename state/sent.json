@@ -2,126 +2,6 @@
  "_comment": "슬롯 간 중복 발송 차단용 발송 이력. scripts/record_sent.py가 매 발송 후 갱신하고, 다음 슬롯의 collect.py가 읽어 같은 기사를 수집 단계에서 제외한다. 최근 96시간분만 보존.",
  "sent": [
   {
-   "slot": "afternoon",
-   "sent_kst": "2026-11-29 14:54",
-   "title": "서울 집값 상승 기대 꺾였다… 고가 아파트 3년 10개월 만에 최대 하락",
-   "url": "https://n.news.naver.com/mnews/article/008/0005447888?sid=101"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-11-29 14:54",
-   "title": "두산 EFC 선매입…GS건설 PF 출구 가시화",
-   "url": "https://www.bloter.net/news/articleView.html?idxno=679950"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-11-29 14:54",
-   "title": "서울 집값·대출 규제에 경기로 눈 돌린다…'탈서울' 매수 4년 만에 최대",
-   "url": "https://view.asiae.co.kr/article/2026112910042012540"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-11-29 14:54",
-   "title": "공공성 의심 받는 지분적립형…5년마다 1억대 추가 대금에 20년간 이자까지",
-   "url": "https://www.hani.co.kr/arti/economy/property/1289587.html"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-11-29 14:54",
-   "title": "지방도 '얼죽신'…신축 3.8% 오를 때 구축은 1.4% 상승",
-   "url": "https://www.newsis.com/view/NISX20261127_0003886723"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-11-29 14:54",
-   "title": "CJ대한통운, 인천항에 국내 첫 해상 복합물류센터…\"아시아 허브 겨냥\"",
-   "url": "https://www.newsis.com/view/NISX20261129_0003887602"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-11-29 14:54",
-   "title": "기준금리 3.25%에 꺾이는 집값…\"내년까지 부동산 하방 압력 뚜렷\"",
-   "url": "https://www.newsis.com/view/NISX20261129_0003887487"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-11-29 14:54",
-   "title": "유나이티드피델리티 은행 파산…고금리로 부동산 대출 부실",
-   "url": "https://www.sedaily.com/article/20120246?ref=naver"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-11-29 14:54",
-   "title": "세제개편 여파에 고가 아파트 가격 조정…강북권은 상승세",
-   "url": "https://n.news.naver.com/mnews/article/119/0003160645?sid=101"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-11-29 14:54",
-   "title": "11월 경기 집값 1.09%↑ 올해 최대…동탄 한 달 새 4.32% 급등",
-   "url": "https://www.news1.kr/realestate/general/6369490"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-11-29 14:54",
-   "title": "제2의 ELS 사태 막는다…금감원, 상품 설계부터 점검",
-   "url": "https://n.news.naver.com/mnews/article/030/0003490987?sid=101"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-11-29 14:54",
-   "title": "고난도 상품 심의 문턱 더 낮춘 증권사…금감원, 검사서 드러나",
-   "url": "https://n.news.naver.com/mnews/article/648/0000053077?sid=101"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-11-29 14:54",
-   "title": "현대차 GPU 2만장·대한항공 무인기…국민성장펀드 4.3조 승인",
-   "url": "https://n.news.naver.com/mnews/article/123/0002395046?sid=101"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-11-29 14:54",
-   "title": "11월 주요 은행 주담대 1.4조 늘어… 주가급락에 신용대출도 8900억원 ↑",
-   "url": "https://n.news.naver.com/mnews/article/022/0004178959?sid=101"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-11-29 14:54",
-   "title": "저축은행 3개 분기 연속 흑자·누적순익 8856억…연체율 6.2%로 0.1%P↓",
-   "url": "https://view.asiae.co.kr/article/2026112718254084021"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-11-29 14:54",
-   "title": "흑자 소형주, 상폐 면한다...코스닥 10억·코스피 30억 이익 기준",
-   "url": "https://n.news.naver.com/mnews/article/243/0000106444?sid=101"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-11-29 14:54",
-   "title": "재난 피해자 보험금 수령 144일서 18일로…행안부, 적극행정 대상",
-   "url": "https://view.asiae.co.kr/article/2026112905171738221"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-11-29 14:54",
-   "title": "농협은행, 내년 경영전략으로 AI 은행·슈퍼플랫폼 추진 확정",
-   "url": "https://n.news.naver.com/mnews/article/079/0004214930?sid=101"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-11-29 14:54",
-   "title": "KB증권, ABS 3兆 주관하고도 내년 7000억 딜 선점 [fn마켓워치]",
-   "url": "https://www.fnnews.com/news/202611270919574671"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-11-29 14:54",
-   "title": "\"반도체 초호황이라는데\"… 추가 소득 576조원 중 가계 몫은 7%뿐",
-   "url": "https://n.news.naver.com/mnews/article/081/0003704153?sid=101"
-  },
-  {
    "slot": "evening",
    "sent_kst": "2026-11-29 21:47",
    "title": "강남 3구 집값 일제히 하락…이 대통령, 폭락 대비 공공매입 검토",
@@ -2154,7 +2034,127 @@
    "sent_kst": "2026-12-03 14:52",
    "title": "현대카드가 열고 인뱅이 키운다…토스뱅크도 애플페이 가세",
    "url": "https://www.news1.kr/finance/bank/6374617"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-03 21:45",
+   "title": "이재명표 공적주택에 내년 30조 푼다",
+   "url": "https://www.mk.co.kr/article/12225402"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-03 21:45",
+   "title": "집값 식었지만 전월세는 ‘불장’…성북·노원구 올해만 17% 올라",
+   "url": "https://www.sedaily.com/article/20122512?ref=naver"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-03 21:45",
+   "title": "[단독] 서울 빌라 ㎡당 평균 매매가 1000만원 시대… 10년새 2배 '쑥'",
+   "url": "https://n.news.naver.com/mnews/article/008/0005450437?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-03 21:45",
+   "title": "고령화에 신탁업 규제 완화 속도…노후관리부터 가업승계까지",
+   "url": "https://n.news.naver.com/mnews/article/243/0000106684?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-03 21:45",
+   "title": "신한은행, 밀레니엄 힐튼호텔 부지 개발사업 3조7000억원 금융주선 완료",
+   "url": "https://n.news.naver.com/mnews/article/629/0000558218?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-03 21:45",
+   "title": "GTX가 흔드는 서울 오피스 3대 권역…'넥스트 업무지구' 어디?",
+   "url": "https://www.fnnews.com/news/202612031658568849"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-03 21:45",
+   "title": "자금조달 부담에…도심복합사업 줄줄이 유찰",
+   "url": "https://www.hankyung.com/article/2026120380791"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-03 21:45",
+   "title": "한신평 \"저축銀 PF부실 일부 떠안아…정리 지연될 수도\"",
+   "url": "https://www.sedaily.com/article/20122338?ref=naver"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-03 21:45",
+   "title": "‘49대1’ 뚫고도 안 살래요…서울 행복주택 당첨자 절반 가까이 계약 포기",
+   "url": "https://n.news.naver.com/mnews/article/016/0002732295?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-03 21:45",
+   "title": "법원 제동에 공정위 심의까지…최윤범 고려아연 경영권 방어 시험대",
+   "url": "https://magazine.hankyung.com/business/article/202612025710b"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-03 21:45",
+   "title": "신한은행장에 김정남…정상혁은 증권사행 '파격 실험'",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053249?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-03 21:45",
+   "title": "하나증권, 각자대표 체제로 전환…정영균·박재현 투톱",
+   "url": "https://www.sedaily.com/article/20122549?ref=naver"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-03 21:45",
+   "title": "부산·경남은행 통합 검토 공식화, BNK금융의 지역금융 경쟁력 강화 모...",
+   "url": "https://n.news.naver.com/mnews/article/002/0002468882?sid=102"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-03 21:45",
+   "title": "김형년 두나무 부회장 사의…\"네이버와 딜 완주할 수 없어\"",
+   "url": "https://www.joongang.co.kr/article/25484428"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-03 21:45",
+   "title": "SC제일은행, 6일 0시부터 12시간 거래 중단… \"전산망 교체\"",
+   "url": "https://biz.chosun.com/stock/finance/2026/12/03/TB2RNZR3HFE2FCJM4YK5LSP5XE/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-03 21:45",
+   "title": "[단독] 100조 빚 진 취약차주에 신용대사면 길 열어준다",
+   "url": "https://www.mk.co.kr/article/12225494"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-03 21:45",
+   "title": "\"실손보험 자기부담률 높이면 의료비 감소…4세대 연 59만원↓\"(종합)",
+   "url": "https://n.news.naver.com/mnews/article/001/0016479840?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-03 21:45",
+   "title": "M&A부터 조단위 실탄 확보까지… 중형 증권사 '11번째 종투사' 쟁탈전",
+   "url": "https://n.news.naver.com/mnews/article/029/0003062698?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-03 21:45",
+   "title": "주가 급락에… 호텔신라 EB '상환 압박'",
+   "url": "https://www.fnnews.com/news/202612031805506440"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-03 21:45",
+   "title": "카카오뱅크, ATM 수수료 면제 1년 연장",
+   "url": "https://n.news.naver.com/mnews/article/448/0000655122?sid=101"
   }
  ],
- "updated_kst": "2026-12-03 14:52"
+ "updated_kst": "2026-12-03 21:45"
 }
