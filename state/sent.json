@@ -2,126 +2,6 @@
  "_comment": "슬롯 간 중복 발송 차단용 발송 이력. scripts/record_sent.py가 매 발송 후 갱신하고, 다음 슬롯의 collect.py가 읽어 같은 기사를 수집 단계에서 제외한다. 최근 96시간분만 보존.",
  "sent": [
   {
-   "slot": "midmorning",
-   "sent_kst": "2026-11-29 10:22",
-   "title": "홈플러스, 석 달 새 2천200여 명 퇴사…영업 중단·재개 반복에 생계난",
-   "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233487"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-11-29 10:22",
-   "title": "'알짜 역세권' 부지 노렸다…'2조 몸값' 홈플러스 새 주인 찾나",
-   "url": "https://www.sedaily.com/article/20120184?ref=naver"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-11-29 10:22",
-   "title": "물류센터 신축 부담 커지자…IT·자동화 기술로 눈 돌리는 물류기업",
-   "url": "https://n.news.naver.com/mnews/article/092/0002447357?sid=105"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-11-29 10:22",
-   "title": "내년 공시가 오르면 보유세 최대 2배 뛴다…원베일리 84㎡ 4544만원",
-   "url": "https://n.news.naver.com/mnews/article/016/0002729883?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-11-29 10:22",
-   "title": "분당 재건축 선도지구 \"재초환 폐지해야\" 성명",
-   "url": "https://n.news.naver.com/mnews/article/422/0000930954?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-11-29 10:22",
-   "title": "목동 2만가구 늘어나는데…교통·교육 인프라 확충 숙제[목동의 미래③]",
-   "url": "https://www.newsis.com/view/NISX20261127_0003886679"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-11-29 10:22",
-   "title": "공사비 깎고도 분담금 더 낼 판…주택조합·리모델링 공사비 검증의 '함정'",
-   "url": "https://n.news.naver.com/mnews/article/029/0003061635?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-11-29 10:22",
-   "title": "\"3억 맡기면 월 109만원\" 전월세안심신탁 내달 1호 계약자 나온다 [부동산360]",
-   "url": "https://n.news.naver.com/mnews/article/016/0002729865?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-11-29 10:22",
-   "title": "\"직장인 한 달 월급 다 털어가네\"…전세 씨 마르자 '월세 350만원' 현실로",
-   "url": "https://www.newsis.com/view/NISX20261127_0003885976"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-11-29 10:22",
-   "title": "창밖에 호수·숲 보이면 집값도 다르다…조망 아파트 신고가 행진",
-   "url": "https://n.news.naver.com/mnews/article/119/0003160553?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-11-29 10:22",
-   "title": "\"대부업체 일탈 더는 안 돼\"…금감원, 지자체 등록 6661곳 직접 살핀다",
-   "url": "https://www.mk.co.kr/article/12220817"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-11-29 10:22",
-   "title": "李, 자본시장대전환위에 전권 부여…민간 100% 구성·대통령 직보 체제",
-   "url": "https://www.sedaily.com/article/20120195?ref=naver"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-11-29 10:22",
-   "title": "5대 금융, 증안펀드 약정액 최대 10조원 확대 검토…당국에 자본규제 완화 요구",
-   "url": "https://n.news.naver.com/mnews/article/030/0003490908?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-11-29 10:22",
-   "title": "금융당국, 10년 고정금리 주담대 촉진…목표비율 개편·총량규제 예외 검토",
-   "url": "https://n.news.naver.com/mnews/article/030/0003490902?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-11-29 10:22",
-   "title": "5대 은행 가계대출 2조4429억원 증가…신용대출 4개월 만에 최대폭",
-   "url": "https://n.news.naver.com/mnews/article/030/0003490901?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-11-29 10:22",
-   "title": "공개매수시 이사회 의견표명 의무화…박상혁, 한국형 베어허그법 발의",
-   "url": "https://n.news.naver.com/mnews/article/029/0003061630?sid=100"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-11-29 10:22",
-   "title": "금리부담에도 다시 후순위채 찍는 보험사…연말 자본확충 잰걸음",
-   "url": "https://n.news.naver.com/mnews/article/001/0016469111?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-11-29 10:22",
-   "title": "은행권 'GPU 확보전' 불붙었다",
-   "url": "https://n.news.naver.com/mnews/article/030/0003490906?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-11-29 10:22",
-   "title": "거래소만의 코인판 끝나나…금융권 '먹거리 쟁탈전'",
-   "url": "https://n.news.naver.com/mnews/article/119/0003160558?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-11-29 10:22",
-   "title": "엇갈린 대기업 신용공여…방산·제철 늘고, 반도체·석화 줄었다",
-   "url": "https://n.news.naver.com/mnews/article/008/0005447809?sid=101"
-  },
-  {
    "slot": "afternoon",
    "sent_kst": "2026-11-29 14:54",
    "title": "서울 집값 상승 기대 꺾였다… 고가 아파트 3년 10개월 만에 최대 하락",
@@ -2034,7 +1914,127 @@
    "sent_kst": "2026-12-03 07:33",
    "title": "[Invest]찬바람 부는 PEF 회수 시장…올해 매각 한 건도 못한 곳 즐비",
    "url": "https://www.investchosun.com/site/data/html_dir/2026/12/01/2026120180212.html"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-03 10:22",
+   "title": "국토부 내년 예산 69.4조 역대 최대…공적주택 22만가구 공급",
+   "url": "https://n.news.naver.com/mnews/article/001/0016477870?sid=100"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-03 10:22",
+   "title": "서울시, 첫 정비사업 자치구 종합평가… 송파구 '최우수'",
+   "url": "https://n.news.naver.com/mnews/article/008/0005449977?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-03 10:22",
+   "title": "PF 건전성 강화한다더니… 인력 검증 문턱 낮추며 '엇박자'",
+   "url": "https://n.news.naver.com/mnews/article/029/0003062521?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-03 10:22",
+   "title": "\"금리 1%p 오르면 이자만 400억 더 부담\"…건설사 '비상'",
+   "url": "https://n.news.naver.com/mnews/article/119/0003162235?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-03 10:22",
+   "title": "기업 밀고 가계 조이자…주담대 5% 육박, 역대급 금리 역전",
+   "url": "https://n.news.naver.com/mnews/article/119/0003162241?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-03 10:22",
+   "title": "10년 만에 씨마른 서울 전세…무주택자는 어디로",
+   "url": "https://www.hankyung.com/article/2026120363436"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-03 10:22",
+   "title": "신영에셋 \"내년 상업용부동산 거래액 최대 33조…올해와 비슷\"",
+   "url": "https://www.news1.kr/realestate/general/6374421"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-03 10:22",
+   "title": "코람코 \"수도권 물류센터, 우량 상온자산 중심으로 공실률 하락\"",
+   "url": "https://n.news.naver.com/mnews/article/008/0005450031?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-03 10:22",
+   "title": "[단독] 현대건설, 정비·개발 조직 통합 추진…초대 수장에 신국현 유력",
+   "url": "https://n.news.naver.com/mnews/article/629/0000557850?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-03 10:22",
+   "title": "[단독] \"일자리 가까워도 지방에선 안 살아요\" LH 지방 공공택지 5300가구 사업 지연",
+   "url": "https://n.news.naver.com/mnews/article/016/0002731820?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-03 10:22",
+   "title": "오늘부터 코인 해외 전송 한은에 보고…'환치기' 환전소 즉시 퇴출",
+   "url": "https://view.asiae.co.kr/article/2026120309193125989"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-03 10:22",
+   "title": "코스콤·NH투자·키움증권, MMF·사모채권 토큰화 사업 협력",
+   "url": "https://n.news.naver.com/mnews/article/001/0016477919?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-03 10:22",
+   "title": "[단독] 오석송 메타바이오메드 대표 \"적대적 M&A 공시보고 알아…대응책 마련할 것\" [시그널]",
+   "url": "https://www.sedaily.com/article/20122132?ref=naver"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-03 10:22",
+   "title": "[Invest] 롯데손보, 조직 31개 없애고 '총괄' 전면 폐지...대주주 변경 전 '대수술'",
+   "url": "https://www.investchosun.com/site/data/html_dir/2026/12/02/2026120280129.html"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-03 10:22",
+   "title": "[Invest] 신한은행장 인사 4파전 전망…정상혁 수성이냐 새 얼굴 등장이냐",
+   "url": "https://www.investchosun.com/site/data/html_dir/2026/12/02/2026120280149.html"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-03 10:22",
+   "title": "임원 47명 중 40명 임기만료…NH증권 대규모 물갈이",
+   "url": "https://dealsite.co.kr/articles/173724"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-03 10:22",
+   "title": "카카오·케이뱅크 전세대출 감소율 5대 은행의 두 배…사업자대출로 눈 돌려",
+   "url": "https://www.news1.kr/finance/bank/6372503"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-03 10:22",
+   "title": "금융권 AI해킹 쑥대밭 속 홀로 '안전지대'…카드업계, 보안투자 효과 봤나",
+   "url": "https://www.newsis.com/view/NISX20261202_0003893197"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-03 10:22",
+   "title": "초고령사회 대비 나선 KB국민은행…주금공과 신탁서비스 확대",
+   "url": "https://n.news.naver.com/mnews/article/029/0003062554?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-03 10:22",
+   "title": "푸본현대 해외투자 공시 '허점투성이'…32배 차이도 못 걸러내",
+   "url": "https://dealsite.co.kr/articles/173909"
   }
  ],
- "updated_kst": "2026-12-03 07:33"
+ "updated_kst": "2026-12-03 10:22"
 }
