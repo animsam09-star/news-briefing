@@ -1446,7 +1446,127 @@
    "sent_kst": "2026-12-06 21:41",
    "title": "금융자산 10억 이상 부자, 처음으로 인구 1% 넘었다",
    "url": "https://www.donga.com/news/Economy/article/all/20261206/135149407/1"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-07 06:34",
+   "title": "공적주택에 30조 쏟는 정부…주택 수급 안정은 과제",
+   "url": "https://news.mtn.co.kr/article/2026120416020559356"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-07 06:34",
+   "title": "129조 미래대응기금 여유자금, 부동산에도 투자…이재명표 주택 매입 재원될까",
+   "url": "https://n.news.naver.com/mnews/article/011/0004689973?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-07 06:34",
+   "title": "삼성·SK 입주, 군공항 이전 눈앞… 순항하는 호남 반도체 산단",
+   "url": "https://n.news.naver.com/mnews/article/081/0003706445?sid=102"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-07 06:34",
+   "title": "도시가스업계, 지역난방 신규택지 주배관설치 의무 삭제 추진",
+   "url": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53098"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-07 06:34",
+   "title": "고금리 여파 강제경매 매각 1년 새 83.1% 급등",
+   "url": "https://n.news.naver.com/mnews/article/087/0001235810?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-07 06:34",
+   "title": "\"4년 받고 2년 더\"…목동 재건축 2라운드, 건설사들 '금융조건' 경쟁",
+   "url": "https://www.newsis.com/view/NISX20261206_0003897693"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-07 06:34",
+   "title": "재개발·재건축 지역도 3년내 9만가구 이주",
+   "url": "https://n.news.naver.com/mnews/article/023/0004013809?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-07 06:34",
+   "title": "SH, 공공임대 늘렸더니 재산세 477억원…종부세도 2.7배",
+   "url": "https://www.news1.kr/realestate/general/6376658"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-07 06:34",
+   "title": "5억 이하 30평대 전셋집, 서울에 도봉구만 남았다",
+   "url": "https://n.news.naver.com/mnews/article/023/0004013818?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-07 06:34",
+   "title": "강북권에도 쌓이는 아파트 매물… 증가율 강남3구의 6배",
+   "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/07/VJ4OGERTMBDKNOSLRXDHIYCJFE/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-07 06:34",
+   "title": "돈 푸는 정부, 돈 죄는 한은…'엇박자 정책' 충돌",
+   "url": "https://n.news.naver.com/mnews/article/417/0001166912?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-07 06:34",
+   "title": "KB·신한·하나은행 새 사령탑 출사표…'AI·자본시장'으로 금융 새 판 짠다",
+   "url": "https://n.news.naver.com/mnews/article/468/0001285783?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-07 06:34",
+   "title": "\"가계대출 막히자 사장님 잡았다\"..인뱅 기업대출 9조원 넘었다",
+   "url": "https://www.fnnews.com/news/202612060950084063"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-07 06:34",
+   "title": "영끌해 산 집, 더이상 이자 낼 돈이 없다… 주담대 연체 1.8조",
+   "url": "https://n.news.naver.com/mnews/article/081/0003706459?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-07 06:34",
+   "title": "4대 은행 연말 '인사 태풍' 예고…부행장 66명중 60명 임기 만료",
+   "url": "https://www.news1.kr/finance/general-finance/6377621"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-07 06:34",
+   "title": "자산운용사 3분기 순이익 1740억원 급감…10곳 중 6곳 적자",
+   "url": "https://www.newsis.com/view/NISX20261206_0003897478"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-07 06:34",
+   "title": "농협중앙회 5000억 추징 위기…농촌 경제 날벼락",
+   "url": "https://n.news.naver.com/mnews/article/662/0000110087?sid=102"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-07 06:34",
+   "title": "코리아 디스카운트 해소한다더니… 예외 넓어져 취지 무력화",
+   "url": "https://www.kmib.co.kr/article/20261206501265"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-07 06:34",
+   "title": "서학개미, 하반기 32조원 매수 '역대 최대'",
+   "url": "https://n.news.naver.com/mnews/article/022/0004180967?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-07 06:34",
+   "title": "제약·바이오 잔혹사…올해 상장한 15곳 중 14곳 공모가 밑돌아",
+   "url": "https://biz.chosun.com/science-chosun/bio/2026/12/07/7M7BP63O3RAGXGXC4DAQJVSOXM/?utm_source=naver&utm_medium=original&utm_campaign=biz"
   }
  ],
- "updated_kst": "2026-12-06 21:41"
+ "updated_kst": "2026-12-07 06:34"
 }
