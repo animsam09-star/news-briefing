@@ -2,306 +2,6 @@
  "_comment": "슬롯 간 중복 발송 차단용 발송 이력. scripts/record_sent.py가 매 발송 후 갱신하고, 다음 슬롯의 collect.py가 읽어 같은 기사를 수집 단계에서 제외한다. 최근 96시간분만 보존.",
  "sent": [
   {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-02 14:52",
-   "title": "'집값 띄우기' 잡는다…161만건 뒤져 미등기 1518건 적발",
-   "url": "https://www.sedaily.com/article/20121787?ref=naver"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-02 14:52",
-   "title": "재초환에 꼬이는 재건축 셈법…공사비 높이고 리모델링 선회",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510382"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-02 14:52",
-   "title": "\"우리 동네는 2년째 0가구\" 서울 8개구는 '분양 제로' [부동산360]",
-   "url": "https://n.news.naver.com/mnews/article/016/0002731380?sid=101"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-02 14:52",
-   "title": "[단독] 더와이즈, 홈플러스 '버틸 돈' 3000억 추가해 총 1.2兆 조달 추...",
-   "url": "https://biz.chosun.com/distribution/channel/2026/12/02/6IMGZMA5F5GDFI2Y2JKPW2B46Q/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-02 14:52",
-   "title": "GA에도 '금융권 보안' 잣대…금감원, 내부통제 평가에 보안 항목 신설",
-   "url": "https://n.news.naver.com/mnews/article/016/0002731622?sid=101"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-02 14:52",
-   "title": "미공개 M&A 정보로 200억대 부당이득…1명이 100억 넘게 챙겨(종합)",
-   "url": "https://www.news1.kr/finance/general-stock/6373313"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-02 14:52",
-   "title": "카드·캐피탈사도 '사잇돌대출' 출시…중신용자 최대 3000만원",
-   "url": "https://www.khan.co.kr/article/202612021426001"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-02 14:52",
-   "title": "'100조원+α' 시장안정프로그램 내년 연장…올해 회사채·CP 20조원 매입",
-   "url": "https://www.newsis.com/view/NISX20261202_0003892139"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-02 14:52",
-   "title": "디지털자산법 정부안 공개…지분제한·스테이블코인 논란 풀 수 있을까",
-   "url": "https://magazine.hankyung.com/business/article/202611261418b"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-02 14:52",
-   "title": "대형주 주도 자사주 '9.6조 매입'…규제 완화에 증시 반등 탄력",
-   "url": "https://www.sedaily.com/article/20121681?ref=naver"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-02 14:52",
-   "title": "중기부, 은행·정책기관과 맞손…중기·소상공인에 6조4000억원 푼다",
-   "url": "https://www.news1.kr/industry/sb-founded/6373170"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-02 14:52",
-   "title": "횡령·배임 경영진 복귀 때 대주주 의결권 3%로…국회 토론회서 제안",
-   "url": "https://www.hankyung.com/article/202612024096i"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-02 14:52",
-   "title": "신한투자증권, 7일부터 미국주식 24시간 거래 서비스 시작",
-   "url": "https://www.news1.kr/finance/general-stock/6373380"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-02 14:52",
-   "title": "코스피200 기업 4곳 중 1곳, 행동주의 표적 됐다",
-   "url": "https://www.newsis.com/view/NISX20261202_0003892154"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 20:24",
-   "title": "내년이라도 팔아라? 2028년부터 2주택자 세금 급등",
-   "url": "https://www.mk.co.kr/article/12222917"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 20:24",
-   "title": "조합이냐 신탁이냐… 서울시, 정비사업 주민 전자투표 비용 지원 추진",
-   "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/01/X5DSCJJWKRHLDOXKFXWBSANE5A/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 20:24",
-   "title": "10월 말 기준 전국 미분양 6만7,412호",
-   "url": "https://www.arunews.com/news/articleView.html?idxno=70283"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 20:24",
-   "title": "[단독] 금리 0.25%P 올리면 집값상승률 0.27%P↓",
-   "url": "https://www.mk.co.kr/article/12223028"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 20:24",
-   "title": "\"GTX가 서울 오피스 지도 바꾼다\"…업무권역, 교통거점 중심으로 재편",
-   "url": "https://www.hankyung.com/article/2026120124961"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 20:24",
-   "title": "[속보]'다자녀 청약통장' 사들여 39채 당첨…브로커 등 118명 검거",
-   "url": "https://n.news.naver.com/mnews/article/021/0002836869?sid=102"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 20:24",
-   "title": "[단독] 김인號 새마을금고의 M&A 승부수…시몬느운용 인수 추진 [fn마켓...",
-   "url": "https://www.fnnews.com/news/202612010842581367"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 20:24",
-   "title": "'역대급 실적' 김미섭·허선호 미래에셋증권 대표, 연임 청신호",
-   "url": "https://n.news.naver.com/mnews/article/138/0002250576?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 20:24",
-   "title": "인카금융, 각자대표에 심두섭 부회장···영업조직 재정비",
-   "url": "https://www.fnnews.com/news/202612011725329646"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 20:24",
-   "title": "서기원 차기 국민은행장 \"젊은 생각이 세대교체 기준\"",
-   "url": "https://www.hankyung.com/article/2026120126571"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 20:24",
-   "title": "부산 본사 둔 KDX, 초대 대표·사외이사 선임… 조각투자 시장 출범 채비",
-   "url": "https://n.news.naver.com/mnews/article/082/0001409903?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 20:24",
-   "title": "공동 사용이냐 직접 구축이냐…엇갈린 증권사 인프라 전략",
-   "url": "https://www.hankyung.com/article/2026120126241"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 20:24",
-   "title": "경실련 '금융사 과태료 최대 100% 감경' 금융당국에 \"봐주기\" 비판",
-   "url": "https://www.kmib.co.kr/article/20261201501789"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 20:24",
-   "title": "코인투자 손실 3년간 이월공제…해외·비상장주식과 형평성 논란",
-   "url": "https://www.hankyung.com/article/2026120126871"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 20:24",
-   "title": "빚 조정 신청 1년 새 4배 늘었는데…저축은행 채무조정 승인율은 '뚝'",
-   "url": "https://www.mk.co.kr/article/12222824"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 20:24",
-   "title": "벤처기업에 돈 대는 카드사들···\"생산적 금융에 새 먹거리까지\"",
-   "url": "https://www.fnnews.com/news/202612011045295849"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 21:40",
-   "title": "안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년",
-   "url": "https://www.mk.co.kr/article/12224324"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 21:40",
-   "title": "LH, 내년 64.8조 투자 … 택지 확보에 29.8조",
-   "url": "https://www.mk.co.kr/article/12224237"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 21:40",
-   "title": "임대인협회, 등록임대 세제특례 폐지에 헌법소원 추진",
-   "url": "https://n.news.naver.com/mnews/article/008/0005449722?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 21:40",
-   "title": "[단독] \"재초환 폐지\" 분당 선도지구도 16일 청와대 간다",
-   "url": "https://www.fnnews.com/news/202612021555017731"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 21:40",
-   "title": "철도망에 104조 투입...GTX D·E·F 모두 추진",
-   "url": "https://n.news.naver.com/mnews/article/215/0001274763?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 21:40",
-   "title": "서울 집합건물 매매 30% 줄어 20개월來 최저",
-   "url": "https://www.sedaily.com/article/20121974?ref=naver"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 21:40",
-   "title": "서울 토허 신청 한 달 새 24% 감소…강남도 외곽도 '관망'",
-   "url": "https://www.newsis.com/view/NISX20261202_0003892773"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 21:40",
-   "title": "건설사, 산본 피하고 분당으로… LH 1기 신도시 재건축 '양극화'",
-   "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/02/HUNSVVGWABHWNNLEFFCEABLTGY/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 21:40",
-   "title": "홈플러스 직원 2200명 줄고 또 휴업…MBK의 '사회적 책임'은",
-   "url": "https://n.news.naver.com/mnews/article/031/0001080622?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 21:40",
-   "title": "빚 못 갚아 주인 바뀐 집 4.5만건…강제경매 '역대 최다' [부동산360]",
-   "url": "https://n.news.naver.com/mnews/article/016/0002731684?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 21:40",
-   "title": "금감원, 증권사 PRS 회계기준 확정...\"위험·보상 기업에 있다면 채권\"",
-   "url": "https://www.fnnews.com/news/202612021805544518"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 21:40",
-   "title": "하나은행장에 강성묵·하나카드 오정택…계열사 7곳 CEO 연임",
-   "url": "https://n.news.naver.com/mnews/article/138/0002250748?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 21:40",
-   "title": "BNK금융, 부산·경남은행 통합 논의 착수",
-   "url": "https://www.sedaily.com/article/20122029?ref=naver"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 21:40",
-   "title": "새마을금고 감독권 이관, 곧 결론나지만… \"문제는 그게 아냐\"",
-   "url": "https://n.news.naver.com/mnews/article/008/0005449744?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 21:40",
-   "title": "강면욱 전 국민연금 기금운용본부장, 증안펀드 투자관리위원장으로",
-   "url": "https://biz.chosun.com/stock/stock_general/2026/12/02/3SVZRFYQ4ZDPRIT2RDDJTVNSBY/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 21:40",
-   "title": "[단독] 위헌 논란 디지털자산법…금융위 공식 법률 검토 없었다",
-   "url": "https://www.hankyung.com/article/202612024053i"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 21:40",
-   "title": "[단독] 20년 묶인 車보험 위자료 인상 검토…내년 보험료 변수로",
-   "url": "https://news.mtn.co.kr/article/2026120216155624235"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 21:40",
-   "title": "유진·다올 결합 자기자본 16위로…중형사 판도 변화",
-   "url": "https://n.news.naver.com/mnews/article/417/0001166469?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 21:40",
-   "title": "김용범 힘 실어준 李 \"자본시장 정책 제안 수용 안되면 직보하라\"",
-   "url": "https://www.hankyung.com/article/2026120256811"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-02 21:40",
-   "title": "금융위, '가두리 코인' 시세조종 사건 수사기관 통보",
-   "url": "https://n.news.naver.com/mnews/article/119/0003162185?sid=101"
-  },
-  {
    "slot": "morning",
    "sent_kst": "2026-12-03 06:37",
    "title": "세입자 있는 아파트도 매입해 공공임대… 중산층 입주 대상 포함",
@@ -1626,7 +1326,127 @@
    "sent_kst": "2026-12-06 14:50",
    "title": "3분기 증시 부진에 저축은행 이익 급락…상위 10곳 72%↓",
    "url": "https://n.news.naver.com/mnews/article/079/0004217366?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-06 21:41",
+   "title": "공공 쏠린 정책·금리 쇼크... 내년 민간 분양은 더 꽁꽁",
+   "url": "https://www.fnnews.com/news/202612061833146313"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-06 21:41",
+   "title": "서울 아파트 분양 계획比 75% 그쳐",
+   "url": "https://www.fnnews.com/news/202612061834561050"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-06 21:41",
+   "title": "'분상제 국평 33억'에 제도 실효성 의문…\"현금부자만 배불려\"",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01869606645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-06 21:41",
+   "title": "아파트값도 강남 찬바람, 강북은 고공행진",
+   "url": "https://www.hankyung.com/article/2026120623911"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-06 21:41",
+   "title": "갱신권 안 쓴 전세, 보증금 12% 넘게 올랐다",
+   "url": "https://www.sedaily.com/article/20123320?ref=naver"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-06 21:41",
+   "title": "제이알글로벌리츠, 8개월 만에 정상화 시동",
+   "url": "https://www.mk.co.kr/article/12227245"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-06 21:41",
+   "title": "상위 20% 자산, '비거주 부동산·금융 투자'가 70% 늘렸다",
+   "url": "https://www.khan.co.kr/article/202612062059005"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-06 21:41",
+   "title": "임대 1채당 232만원 손해…'생산적 금융' 원칙도 역행",
+   "url": "https://www.sedaily.com/article/20123293?ref=naver"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-06 21:41",
+   "title": "늘어난 외국인 집주인…중국은 부천, 강남은?",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053304?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-06 21:41",
+   "title": "'강남도 아닌데' 평당 9000만원 넘었다…요즘 뜨는 동네",
+   "url": "https://www.hankyung.com/article/2026120623931"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-06 21:41",
+   "title": "[단독] \"수익자 부담 원칙\"...증안펀드, 증권사 출자 부담 50% 이상 추진",
+   "url": "https://www.fnnews.com/news/202612061420011405"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-06 21:41",
+   "title": "한화생명도 50.1% 턱걸이…내년 기본자본 K-ICS 규제 앞두고 보험사 '자본의 질' 시험대",
+   "url": "https://n.news.naver.com/mnews/article/468/0001285738?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-06 21:41",
+   "title": "부산·경남銀 통합땐 '年 3000억' 비용절감 효과",
+   "url": "https://www.sedaily.com/article/20123289?ref=naver"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-06 21:41",
+   "title": "[단독] 자본시장 대전환委 \"이르면 내달 개혁 과제 발표\"",
+   "url": "https://www.sedaily.com/article/20123343?ref=naver"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-06 21:41",
+   "title": "몸집 키우던 ETF 주춤…순자산 50억미만 상품 88% 늘었다",
+   "url": "https://www.fnnews.com/news/202612061806275062"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-06 21:41",
+   "title": "LG그룹 장녀부부, 미공개정보 주식의혹 '무죄' 확정…공소청 상고 안해",
+   "url": "https://www.hankyung.com/article/2026120625647"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-06 21:41",
+   "title": "8조원대 상속머니 잡는다… 신한銀, 유언대용신탁 조직 신설",
+   "url": "https://www.fnnews.com/news/202612061833171101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-06 21:41",
+   "title": "'나이롱 환자' 잡는다…경상환자 합의금 줄고 중상환자 보장 강화",
+   "url": "https://n.news.naver.com/mnews/article/119/0003163097?sid=102"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-06 21:41",
+   "title": "공제회 돈줄 반토막…사모펀드 '자금 한파'",
+   "url": "https://www.mk.co.kr/article/12227253"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-06 21:41",
+   "title": "금융자산 10억 이상 부자, 처음으로 인구 1% 넘었다",
+   "url": "https://www.donga.com/news/Economy/article/all/20261206/135149407/1"
   }
  ],
- "updated_kst": "2026-12-06 14:50"
+ "updated_kst": "2026-12-06 21:41"
 }
