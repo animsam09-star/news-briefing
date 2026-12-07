@@ -1362,7 +1362,121 @@
    "sent_kst": "2026-12-07 21:45",
    "title": "'삼전닉스 달러' 유입에 은행권 외환 수익 급증",
    "url": "https://www.mk.co.kr/article/12228084"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-08 06:29",
+   "title": "서울시 '용적률 이양제' 사실상 중단…국토부 이견에 도입 제동",
+   "url": "https://www.news1.kr/realestate/general/6378835"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-08 06:29",
+   "title": "[단독] 서울서만 7만건 토지거래허가… 실거주 조사 구멍 투성",
+   "url": "https://www.kmib.co.kr/article/20261207501813"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-08 06:29",
+   "title": "놀리고 있는 농지·임야·나대지 등 비사업용 토지 2028년부터 '양도세 폭탄'",
+   "url": "https://n.news.naver.com/mnews/article/023/0004013969?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-08 06:29",
+   "title": "LH, 수도권 22곳 공공재개발… \"주택 공급 속도 높인다\"",
+   "url": "https://www.kmib.co.kr/article/20261207501800"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-08 06:29",
+   "title": "5년 만에 대규모 청약…세종 '공급 절벽' 해소되나",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732388&ref=A"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-08 06:29",
+   "title": "서울 집값 95주 만에 하락… 토허제 해제론 고개",
+   "url": "https://n.news.naver.com/mnews/article/023/0004013967?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-08 06:29",
+   "title": "평균 16억인데…서울 아파트 수요 15억 이하 몰려",
+   "url": "https://n.news.naver.com/mnews/article/417/0001167065?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-08 06:29",
+   "title": "아파트 경매건수 올해 처음 4000건 넘겨…수억씩 낮은 가격에 낙찰 [집슐랭]",
+   "url": "https://www.sedaily.com/article/20123851?ref=naver"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-08 06:29",
+   "title": "상장 리츠, 운용사 대주주 부동산 고가 매입 논란",
+   "url": "https://n.news.naver.com/mnews/article/023/0004013982?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-08 06:29",
+   "title": "네이버·두나무 결합, 연내 결론 불투명…거래소 지분 제한도 변수",
+   "url": "https://www.news1.kr/economy/trend/6378670"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-08 06:29",
+   "title": "금융지주 해킹 과징금 50억→최대 2.4조…전금법 개정안, 국회 넘을까",
+   "url": "https://www.news1.kr/finance/general-finance/6378864"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-08 06:29",
+   "title": "김용범호 자대위, 첫 의제 '의무공개매수' 찍었다…입법 변수로",
+   "url": "https://n.news.naver.com/mnews/article/079/0004217833?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-08 06:29",
+   "title": "\"아빠 치매라 몰라\" 보험금 꿀꺽?...'신탁 수익자=환자 본인' 검토",
+   "url": "https://n.news.naver.com/mnews/article/008/0005451998?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-08 06:29",
+   "title": "수수료 줄고, 설계사 영입도 제동…GA업계 잇단 규제에 '비상'",
+   "url": "https://www.news1.kr/finance/insurance-card/6378786"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-08 06:29",
+   "title": "스튜어드십 코드 강화 시행 한 달 전…10곳은 9년째 '참여 지연'",
+   "url": "https://www.news1.kr/finance/general-stock/6378936"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-08 06:29",
+   "title": "자사주 소각 의무화 9개월…상장사 4곳 중 3곳 '소각 0주'",
+   "url": "https://www.news1.kr/industry/general-industry/6378842"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-08 06:29",
+   "title": "내년부터 4대 금융지주 모두 비과세 배당",
+   "url": "https://n.news.naver.com/mnews/article/008/0005451966?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-08 06:29",
+   "title": "새출발기금, 내년 빚 3.4조 탕감…소상공인 5만 명 지원",
+   "url": "https://www.sedaily.com/article/20123873?ref=naver"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-08 06:29",
+   "title": "산은 해킹에 216명 정보 유출…주민번호 등 포함",
+   "url": "https://n.news.naver.com/mnews/article/422/0000933968?sid=101"
   }
  ],
- "updated_kst": "2026-12-07 21:45"
+ "updated_kst": "2026-12-08 06:29"
 }
