@@ -2,114 +2,6 @@
  "_comment": "슬롯 간 중복 발송 차단용 발송 이력. scripts/record_sent.py가 매 발송 후 갱신하고, 다음 슬롯의 collect.py가 읽어 같은 기사를 수집 단계에서 제외한다. 최근 96시간분만 보존.",
  "sent": [
   {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-04 10:25",
-   "title": "\"우리 동네 빌라촌도 아파트로?\" 서울 가로주택 조합설립인가 석달새 25%↑[부동산360]",
-   "url": "https://n.news.naver.com/mnews/article/016/0002732435?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-04 10:25",
-   "title": "서울 꺾였는데 경기 아파트값 또 올랐다…올해 상승률 작년의 7배",
-   "url": "https://view.asiae.co.kr/article/2026120323030784575"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-04 10:25",
-   "title": "원베일리·은마 등 내년 보유세 4500만원 시대 열리나",
-   "url": "https://www.newsis.com/view/NISX20261203_0003894719"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-04 10:25",
-   "title": "10월 서울 오피스 거래액 2.3조원…전월比 125% 증가[부동산AtoZ]",
-   "url": "https://view.asiae.co.kr/article/2026120400164407049"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-04 10:25",
-   "title": "철도망 확충에 역대 최대 236조 투입…GTX-D·E·F 신설",
-   "url": "https://www.joongang.co.kr/article/25484593"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-04 10:25",
-   "title": "제이알글로벌리츠, 자율구조조정 졸업 청신호…채무변제안 가결",
-   "url": "https://www.newsis.com/view/NISX20261204_0003895307"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-04 10:25",
-   "title": "경기도 아파트 전세 매물, 1년 새 33%↓…전셋값 5.7%·월셋값 5.4%↑",
-   "url": "https://n.news.naver.com/mnews/article/081/0003705977?sid=102"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-04 10:25",
-   "title": "광명전기, PF 족쇄 풀고 '1000억 자본 확충' 승부수로 상폐 정면 돌파",
-   "url": "https://www.bloter.net/news/articleView.html?idxno=680294"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-04 10:25",
-   "title": "김정남 차기 신한은행장 후보 \"3년간 정보보안에 3300억 투자…신뢰 회복 최우선\"",
-   "url": "https://n.news.naver.com/mnews/article/030/0003493212?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-04 10:25",
-   "title": "5대 시중은행 중 4곳 CEO 선출…남은 농협銀 일정은",
-   "url": "https://www.newsis.com/view/NISX20261203_0003894826"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-04 10:25",
-   "title": "윤호영 6연임·최우형 두 번째 연임하나…재신임 가를 변수는?",
-   "url": "https://n.news.naver.com/mnews/article/243/0000106689?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-04 10:25",
-   "title": "[신협의 민낯]③ 검사만 4100여 차례…시정 안 된 '깜깜이' 수두룩",
-   "url": "https://www.bloter.net/news/articleView.html?idxno=680121"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-04 10:25",
-   "title": "[테크메이트 금융사태] 중복된 담보대출 흔들…신한·JB우리 2500억 물렸다",
-   "url": "https://dealsite.co.kr/articles/174067"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-04 10:25",
-   "title": "\"최대 40조원 거론되는 증안펀드…은행·증권·보험사 부담 크지 않아\"",
-   "url": "https://biz.chosun.com/stock/stock_general/2026/12/04/YJTW5OO7IVF5PNO6LD2ZVRT4OI/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-04 10:25",
-   "title": "STO 개막 두 달 앞으로…증권가 '합종연횡' 가속페달",
-   "url": "https://n.news.naver.com/mnews/article/088/0001044000?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-04 10:25",
-   "title": "\"주식 대신 예금\"…7개월 새 100조 몰리고 연 4%대 예금 돌아왔다",
-   "url": "https://www.news1.kr/finance/general-finance/6375102"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-04 10:25",
-   "title": "[지배구조 분석] 미래에셋 IB 독립사업부 구상, 1년 만에 접었다",
-   "url": "https://dealsite.co.kr/articles/174013"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-04 10:25",
-   "title": "생보·손보협회장 인선 언제쯤?…차기 수장 누가 되나",
-   "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5234446"
-  },
-  {
    "slot": "afternoon",
    "sent_kst": "2026-12-04 15:00",
    "title": "서울시, 정비사업 3곳 통합심의 조건부 의결",
@@ -1440,7 +1332,127 @@
    "sent_kst": "2026-12-08 10:20",
    "title": "스페이스X에 발목 잡힌 미래에셋증권, 4분기도 적자 전망",
    "url": "https://n.news.naver.com/mnews/article/022/0004181358?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-08 14:51",
+   "title": "광명시흥 3기 신도시 보상 절차 본격화… 인근 ‘천왕역 모아엘가 트레뷰’ 무순위 청약 진행",
+   "url": "https://n.news.naver.com/mnews/article/029/0003063314?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-08 14:51",
+   "title": "대전 죽동2·구성2지구 협의보상 착수…총 8812가구 공급 추진",
+   "url": "https://n.news.naver.com/mnews/article/002/0002469448?sid=102"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-08 14:51",
+   "title": "“서초 신축 아파트가 마포보다 싸다”…분상제에 뒤집힌 서울 분양가",
+   "url": "https://www.mk.co.kr/article/12228793"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-08 14:51",
+   "title": "12월 아파트 분양전망 넉 달째 하락…수도권 18p 넘게 떨어져",
+   "url": "https://n.news.naver.com/mnews/article/629/0000559384?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-08 14:51",
+   "title": "10월 전국 청약 단지 68% ‘1대 1’도 못 넘었다…반포는 다를까 [부동산360]",
+   "url": "https://n.news.naver.com/mnews/article/016/0002733947?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-08 14:51",
+   "title": "\"이사하면 갈 곳 없어요\"…'서울 정비사업 구역' 주민 68%가 세입자",
+   "url": "https://n.news.naver.com/mnews/article/008/0005452282?sid=102"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-08 14:51",
+   "title": "제이알글로벌리츠 주주연대, 이사회 과반 확보 추진…운용사 교체 재시도",
+   "url": "https://n.news.naver.com/mnews/article/138/0002251330?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-08 14:51",
+   "title": "\"북항 돔 아레나\" 8일 공모 신청…3조원 '랜드마크' 첫 관문",
+   "url": "https://n.news.naver.com/mnews/article/079/0004218003?sid=102"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-08 14:51",
+   "title": "강남 개포주공 6·7단지 내년 초 이주…전월세 시장 초긴장",
+   "url": "https://view.asiae.co.kr/article/2026120808543267281"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-08 14:51",
+   "title": "한국부동산원, 건물신축단가표 개정…모듈러주택 표준단가 첫 수록",
+   "url": "https://n.news.naver.com/mnews/article/029/0003063387?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-08 14:51",
+   "title": "투자상품 가입할 때 ‘손실 위험’부터 설명…금융당국, 내년 시행",
+   "url": "https://n.news.naver.com/mnews/article/016/0002734064?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-08 14:51",
+   "title": "보험사 위험관리 공시 대폭 강화…듀레이션갭·자본증권 현황 공개",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448533"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-08 14:51",
+   "title": "5대은행 ‘장기고정금리 대출’ 내년 초 나온다 [H-EXCLUSIVE]",
+   "url": "https://n.news.naver.com/mnews/article/016/0002734043?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-08 14:51",
+   "title": "'건보공단·금감원 등 특사경 권한 확대' 법안, 법사위 통과",
+   "url": "https://n.news.naver.com/mnews/article/008/0005452243?sid=100"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-08 14:51",
+   "title": "[단독] 금감원, 삼성증권·제주은행 현장점검 중…해킹대응TF 본격화",
+   "url": "https://n.news.naver.com/mnews/article/079/0004217920?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-08 14:51",
+   "title": "[단독]중수청, '1.6조 과징금' 국고채 담합 본격 수사…첫 고발인 조사",
+   "url": "https://www.newsis.com/view/NISX20261208_0003900283"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-08 14:51",
+   "title": "'25조 PRS 시장' 제동…만기 앞둔 대기업 차환 비상",
+   "url": "https://www.hankyung.com/article/202612073434r"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-08 14:51",
+   "title": "KB증권, 서금원 OCIO 우선협상대상자 선정",
+   "url": "https://n.news.naver.com/mnews/article/008/0005452315?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-08 14:51",
+   "title": "BNK금융, 부산·경남은행 통합 이해관계자 협의체 구성",
+   "url": "https://n.news.naver.com/mnews/article/031/0001082155?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-08 14:51",
+   "title": "NHN페이코도 해킹으로 개인정보 유출…개인·가맹점 606만명 피해",
+   "url": "https://www.newsis.com/view/NISX20261208_0003900344"
   }
  ],
- "updated_kst": "2026-12-08 10:20"
+ "updated_kst": "2026-12-08 14:51"
 }
