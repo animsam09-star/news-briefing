@@ -1782,7 +1782,127 @@
    "sent_kst": "2026-12-09 21:41",
    "title": "국고채 이어 퇴직연금도 담합 의혹…공정위, 대형 증권사 6곳 현장조사",
    "url": "https://www.joongang.co.kr/article/25486111"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-10 06:29",
+   "title": "내년부터 고가주택·고액 주담대 더 죈다…은행 자본부담 최대 4배 추진",
+   "url": "https://www.news1.kr/finance/general-finance/6381175"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-10 06:29",
+   "title": "서울 '공사손해보험' 전면 확대…건설현장 사각지대 해소",
+   "url": "https://n.news.naver.com/mnews/article/119/0003164640?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-10 06:29",
+   "title": "건전성 규제 없는 1000조원 전세보증금…해법은 '공적 중간기구'",
+   "url": "https://n.news.naver.com/mnews/article/629/0000560195?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-10 06:29",
+   "title": "원성 높은 '대출 총량규제'…헌법재판소 간다",
+   "url": "https://n.news.naver.com/mnews/article/417/0001167372?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-10 06:29",
+   "title": "하반기 수도권 민간분양 19% 감소…경기·인천이 주도",
+   "url": "https://www.newsis.com/view/NISX20261209_0003902575"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-10 06:29",
+   "title": "재건축 대신 리모델링… 서울 80개 단지 추진, 대형사도 속속 가세",
+   "url": "https://n.news.naver.com/mnews/article/469/0000970529?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-10 06:29",
+   "title": "올림픽파크포레온 매물 3.5배·헬리오시 1.8배…거래는 '뚝'",
+   "url": "https://www.news1.kr/realestate/general/6381473"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-10 06:29",
+   "title": "\"8억 아파트가 6억에\"…2027년까지 임대사업자 급매물 쏟아진다",
+   "url": "https://www.newsis.com/view/NISX20261209_0003901642"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-10 06:29",
+   "title": "'GTX·AIDC 호재' 부동산 시장이 먼저 반응했다",
+   "url": "https://n.news.naver.com/mnews/article/654/0000216249?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-10 06:29",
+   "title": "해체공사 사고 연평균 235건…안전관리 제도 손질 시급",
+   "url": "https://www.newsis.com/view/NISX20261209_0003902531"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-10 06:29",
+   "title": "두 달 새 금융사 51곳 뚫렸다… AI 해킹 '도장 깨기'에 속수무책인 당국",
+   "url": "https://n.news.naver.com/mnews/article/469/0000970524?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-10 06:29",
+   "title": "보험사, 3분기 지급여력비율 214.9%…주가 하락에 가용자본 27조원 감소",
+   "url": "https://n.news.naver.com/mnews/article/030/0003495243?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-10 06:29",
+   "title": "금감원 연말 인사·조직개편 본격화…금융위 1급 인사도 '촉각'",
+   "url": "https://www.news1.kr/finance/general-finance/6381629"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-10 06:29",
+   "title": "100% 공개매수 요구하면 무산될 수도... 유진·다올證 M&A 내년 초 윤곽",
+   "url": "https://biz.chosun.com/stock/market_trend/2026/12/10/KAEZUSKS3VDQ7COQSTKMBG2G5Y/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-10 06:29",
+   "title": "다올·유진 M&A 불똥 튄 수협은행…상상인증권 대주주 지분인수 '눈치'",
+   "url": "https://www.news1.kr/finance/general-stock/6381577"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-10 06:29",
+   "title": "의무공개매수, 일반주주 매각 기회 보장에 초점 둘 듯",
+   "url": "https://n.news.naver.com/mnews/article/022/0004181959?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-10 06:29",
+   "title": "하나은행, 내년 20개 지자체 금고 맡는다",
+   "url": "https://n.news.naver.com/mnews/article/031/0001082715?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-10 06:29",
+   "title": "2년 적자 팹리스에 100억 신용대출 …신한이 먼저 제안한 이유는",
+   "url": "https://www.sedaily.com/article/20124847?ref=naver"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-10 06:29",
+   "title": "5대 은행은 1년 새 788명 줄고 인터넷은행은 255명 늘어",
+   "url": "https://n.news.naver.com/mnews/article/023/0004014453?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-10 06:29",
+   "title": "돈 안 갚고 출국? 예방법 있다…외국인 신용대출 1조 돌파",
+   "url": "https://www.joongang.co.kr/article/25486186"
   }
  ],
- "updated_kst": "2026-12-09 21:41"
+ "updated_kst": "2026-12-10 06:29"
 }
