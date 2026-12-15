@@ -2,126 +2,6 @@
  "_comment": "슬롯 간 중복 발송 차단용 발송 이력. scripts/record_sent.py가 매 발송 후 갱신하고, 다음 슬롯의 collect.py가 읽어 같은 기사를 수집 단계에서 제외한다. 최근 96시간분만 보존.",
  "sent": [
   {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-11 10:24",
-   "title": "LH, 광명시흥 신도시 설계에 민간 아이디어 받는다…총상금 5억원",
-   "url": "https://n.news.naver.com/mnews/article/016/0002735625?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-11 10:24",
-   "title": "서울 집값 꺾였는데…군포·의왕 아파트값 왜 오르나",
-   "url": "https://n.news.naver.com/mnews/article/119/0003165233?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-11 10:24",
-   "title": "일감 줄고 보험도 줄었다…건설 불황에 위축되는 근재보험",
-   "url": "https://n.news.naver.com/mnews/article/119/0003165230?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-11 10:24",
-   "title": "차라리 과태료 내고 임대주택 팔겠다…등록임대사업자, 억대 재초환 부담",
-   "url": "https://view.asiae.co.kr/article/2026121010351555297"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-11 10:24",
-   "title": "네이버, 쿠팡 '로켓배송'에 도전장...대형 물류센터 10여곳 구축",
-   "url": "https://n.news.naver.com/mnews/article/437/0000525072?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-11 10:24",
-   "title": "[하나자산신탁 민관식號 6년] 취임 후 첫 적자에도 재신임…전문성에 힘 실었다",
-   "url": "https://dealsite.co.kr/articles/174378"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-11 10:24",
-   "title": "경기도-GH, 내년 1월부터 건설기계 임대료·자재 납품대금 직접 지급",
-   "url": "https://view.asiae.co.kr/article/2026121107175079785"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-11 10:24",
-   "title": "내년부터 15억원 넘는 주택대출, 더 깐깐해진다",
-   "url": "https://n.news.naver.com/mnews/article/374/0000548775?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-11 10:24",
-   "title": "'비아파트' 매입 지원 청년미래보금자리론, 2년간 3.4만호 공급 효과",
-   "url": "https://view.asiae.co.kr/article/2026121015580673627"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-11 10:24",
-   "title": "인천공항, 국제선 여객 세계 2위 눈앞…T3·5활주로 등 5단계 사업 지연은 숙제",
-   "url": "https://n.news.naver.com/mnews/article/666/0000136172?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-11 10:24",
-   "title": "각자대표 확산 속 '원톱' 선회까지…대형 증권사 CEO 체제 재편",
-   "url": "https://www.newsis.com/view/NISX20261211_0003904618"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-11 10:24",
-   "title": "산은 '골칫거리' KDB생명, 기업은행으로?…적자 보험사 합병의 딜레마",
-   "url": "https://www.news1.kr/finance/insurance-card/6383066"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-11 10:24",
-   "title": "[다시 불붙은 의무공개매수]③50%에서 100%로…인수비용도 두 배 뛸까",
-   "url": "https://n.news.naver.com/mnews/article/648/0000053452?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-11 10:24",
-   "title": "[Invest]국고채 이어 퇴직연금까지…증권사 관행에 '불법' 낙인 찍는 공정위",
-   "url": "https://www.investchosun.com/site/data/html_dir/2026/12/10/2026121080119.html"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-11 10:24",
-   "title": "PEF 등록 어렵네…번호표 뽑는데만 반 년, 2억 라이선스 거래 시장도",
-   "url": "https://www.investchosun.com/site/data/html_dir/2026/12/10/2026121080133.html"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-11 10:24",
-   "title": "국부펀드 경쟁력 흔들리나…해외 큰손들 95% \"KIC 이전 땐 방문 축소\"",
-   "url": "https://www.fnnews.com/news/202612110912036692"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-11 10:24",
-   "title": "AI비서가 물었다 \"대출 되나요?\"…대리 상담 급증에 빗장 거는 은행들",
-   "url": "https://www.newsis.com/view/NISX20261210_0003904422"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-11 10:24",
-   "title": "\"소비자 편의\" vs \"불법 알선\"…'변호사 연결' 운전자 보험 두고 보험업계·변협 공방",
-   "url": "https://n.news.naver.com/mnews/article/023/0004014762?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-11 10:24",
-   "title": "[테크메이트 금융사태] 중복담보·맞보증…금융당국 감독망도 뚫렸다",
-   "url": "https://dealsite.co.kr/articles/174405"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-11 10:24",
-   "title": "한국투자공사, 내년 아시아 증시 전망 논의…골드만삭스 \"韓·日 비중 확대\"",
-   "url": "https://n.news.naver.com/mnews/article/016/0002735651?sid=101"
-  },
-  {
    "slot": "afternoon",
    "sent_kst": "2026-12-11 14:52",
    "title": "재건축·재개발 속도 붙을까…신탁사 발목 잡던 제도 손질",
@@ -1542,7 +1422,127 @@
    "sent_kst": "2026-12-15 10:18",
    "title": "홈플·롯데카드 이어 미공개정보 유출…MBK 내부통제 역량 또 논란",
    "url": "https://www.news1.kr/industry/general-industry/6386777"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-15 14:50",
+   "title": "호남권 반도체 국가산단 1447만 ㎡로 확대…국무회의 의결",
+   "url": "https://n.news.naver.com/mnews/article/079/0004220345?sid=102"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-15 14:50",
+   "title": "정부가 미분양 100% 사준다는데…건설사 \"착공 유인책으론 역부족\"",
+   "url": "https://n.news.naver.com/mnews/article/016/0002737159?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-15 14:50",
+   "title": "서울 정비구역 지정 5→2년 단축…주택 공급 속도 높인다",
+   "url": "https://n.news.naver.com/mnews/article/417/0001167985?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-15 14:50",
+   "title": "주택공급 법안 3건 중 2건 국회 계류…정비사업 활성화 '제자리'",
+   "url": "https://www.newsis.com/view/NISX20261215_0003909602"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-15 14:50",
+   "title": "퇴직연금 중도인출 3조원 중 2조원은 부동산 매수로…역대 최대치",
+   "url": "https://www.fnnews.com/news/202612151122107177"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-15 14:50",
+   "title": "미분양에 고금리 '이중고'…주택사업경기 한 달 만에 10.0p '급랭'",
+   "url": "https://n.news.naver.com/mnews/article/016/0002737104?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-15 14:50",
+   "title": "中 11월 소매판매 0.5% 증가 그쳐…투자·부동산 침체 심화",
+   "url": "https://n.news.naver.com/mnews/article/008/0005455502?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-15 14:50",
+   "title": "공제회까지 서울 떠나면…오피스 107만㎡ 공실 충격",
+   "url": "https://www.hankyung.com/article/202612148745r"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-15 14:50",
+   "title": "내년 단독주택 공시가 2.83% 오른다…5년 만에 최대폭",
+   "url": "https://www.hankyung.com/article/202612150520i"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-15 14:50",
+   "title": "이성훈 사장 \"LH 개혁안은 내년에…추가 검토 필요\"",
+   "url": "https://n.news.naver.com/mnews/article/016/0002737195?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-15 14:50",
+   "title": "금융사 9곳 소비자보호 '미흡'…은행 3곳 ELS 제재 등에 강등",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053536?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-15 14:50",
+   "title": "PG사 정산금 '외부관리' 의무화…자본금 상향·공시 의무 신설",
+   "url": "https://n.news.naver.com/mnews/article/123/0002396193?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-15 14:50",
+   "title": "인뱅 족쇄 '비대면 원칙' 풀리나…국회서 목적규제 전환론",
+   "url": "https://n.news.naver.com/mnews/article/029/0003064574?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-15 14:50",
+   "title": "자본시장대전환위·재경부, 주가 누르기 방지·배당소득 분리과세 논의",
+   "url": "https://n.news.naver.com/mnews/article/030/0003497133?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-15 14:50",
+   "title": "[단독] KH그룹, 삼부토건 이어 또다른 법정관리업체 '아이앤나' M&A 추진",
+   "url": "https://news.mtn.co.kr/article/2026121510351094864"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-15 14:50",
+   "title": "새 은행장 넘겨 받을 장부엔 부실 7조원…향후 성적표 가른다",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053531?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-15 14:50",
+   "title": "내년 1월부터 프리마켓 개장은 '8시 2분'…넥스트레이드, 제도 손질",
+   "url": "https://n.news.naver.com/mnews/article/030/0003497090?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-15 14:50",
+   "title": "보험사, 車·실손 보험료 인상 요구… 당국은 인상폭 최소화 방침",
+   "url": "https://biz.chosun.com/stock/finance/2026/12/15/3SYBHOAIJVDNZBYI5FKN66KYLI/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-15 14:50",
+   "title": "우리은행, 신규 신용대출 한도 '1억→1000만원' 축소",
+   "url": "https://n.news.naver.com/mnews/article/016/0002737131?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-15 14:50",
+   "title": "\"올해도 배당 못 받나요\"…현대해상·한화손보, 1년 새 1조2000억 더 묶였다",
+   "url": "https://n.news.naver.com/mnews/article/009/0005777922?sid=101"
   }
  ],
- "updated_kst": "2026-12-15 10:18"
+ "updated_kst": "2026-12-15 14:50"
 }
