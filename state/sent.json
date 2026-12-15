@@ -1422,7 +1422,127 @@
    "sent_kst": "2026-12-15 06:30",
    "title": "주말도 점포 열고 유학생 채용… 금융권 '300만 외국인 모시기'",
    "url": "https://n.news.naver.com/mnews/article/081/0003708916?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-15 10:18",
+   "title": "[단독]리츠 민원 3.5배로 늘었는데…금감원, 10년간 검사는 한번[각자도생 제이알리츠]",
+   "url": "https://view.asiae.co.kr/article/2026121508410838219"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-15 10:18",
+   "title": "아파트 반등·오피스텔 뒷걸음… 10월 전국 부동산 거래 7개월 만에 반등",
+   "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/15/SKTJZIWLJJHDNI4KEMPDJUE664/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-15 10:18",
+   "title": "법정관리 졸업 1년, 정비사업 6700억 수주…신동아건설, 공개채용 재개",
+   "url": "https://n.news.naver.com/mnews/article/468/0001287737?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-15 10:18",
+   "title": "서울시, 용산·서울역 '복합개발' 시동…도쿄서 청사진 구상",
+   "url": "https://n.news.naver.com/mnews/article/057/0001982713?sid=102"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-15 10:18",
+   "title": "지난달 서울 아파트 토허 신청 27%↓…신청가격도 하락 전환",
+   "url": "https://www.donga.com/news/Economy/article/all/20261215/135200688/1"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-15 10:18",
+   "title": "성남시, 분당 재건축 물량 1만3429호 확보…5곳 심의 통과",
+   "url": "https://www.news1.kr/local/gyeonggi/6387013"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-15 10:18",
+   "title": "주택 가격 상승세 지속…임대 매물 부족에 전월세 부담 '가중'",
+   "url": "https://n.news.naver.com/mnews/article/123/0002396159?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-15 10:18",
+   "title": "[2026 건설실록①] '시평 13년 왕좌' 삼성물산, 정비수주 건당 1조 넘겼...",
+   "url": "https://n.news.naver.com/mnews/article/031/0001083945?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-15 10:18",
+   "title": "[하나자산신탁 민관식號 6년] 커지는 차입 부담…자금회수 지연 속 이자...",
+   "url": "https://dealsite.co.kr/articles/174541"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-15 10:18",
+   "title": "현대건설 디에이치, 입주민 '자산관리'까지 챙긴다",
+   "url": "https://www.fnnews.com/news/202612150937543691"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-15 10:18",
+   "title": "농협 고위관계자 놀부 골프 후원 압박…계열사 부실 대출",
+   "url": "https://dealsite.co.kr/articles/174096"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-15 10:18",
+   "title": "금감원 수석부원장 교체 임박…금융위 '도미노 인사' 시동",
+   "url": "https://n.news.naver.com/mnews/article/119/0003166372?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-15 10:18",
+   "title": "'CEO 한 명이냐 두 명이냐'…금융지주 증권사 엇갈린 경영 해법",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053521?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-15 10:18",
+   "title": "카디프생명 품고 투자재원 기대한 한투지주, 보험료 유입부터 숙제",
+   "url": "https://dealsite.co.kr/articles/174629"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-15 10:18",
+   "title": "4대 금융지주, 순익 20조 시대 열까…녹록지 않은 4분기",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053524?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-15 10:18",
+   "title": "금감원, 금융보안 전담국 신설 추진…내년까지 보안원 30명 증원",
+   "url": "https://n.news.naver.com/mnews/article/079/0004220195?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-15 10:18",
+   "title": "[단독] 신한금융, 'AI 보안 연구소' 신설 추진…보안체계 대수술",
+   "url": "https://news.mtn.co.kr/article/2026121507464599735"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-15 10:18",
+   "title": "해킹 피해금도 보이스피싱처럼 돌려받는다?…금융당국, 환급 방안 검토",
+   "url": "https://www.newsis.com/view/NISX20261214_0003908460"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-15 10:18",
+   "title": "저축은행 예금금리 3년 만에 4% 눈앞…은행권도 '금리 추격'",
+   "url": "https://www.news1.kr/finance/general-finance/6386360"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-15 10:18",
+   "title": "홈플·롯데카드 이어 미공개정보 유출…MBK 내부통제 역량 또 논란",
+   "url": "https://www.news1.kr/industry/general-industry/6386777"
   }
  ],
- "updated_kst": "2026-12-15 06:30"
+ "updated_kst": "2026-12-15 10:18"
 }
