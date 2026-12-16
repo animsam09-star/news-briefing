@@ -1914,7 +1914,115 @@
    "sent_kst": "2026-12-16 21:42",
    "title": "[단독] 금투협, '증권사 익명 리포트' 규정 개정안 '의결 보류'",
    "url": "https://n.news.naver.com/mnews/article/081/0003709525?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-17 06:32",
+   "title": "\"재초환 폐지하라\" 들고일어난 전국 재건축 조합",
+   "url": "https://n.news.naver.com/mnews/article/023/0004015840?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-17 06:32",
+   "title": "준공 후 미분양 공공이 떠안는다…건설사 숨통 틔울까, 재정 부담 키울까",
+   "url": "https://www.newsis.com/view/NISX20261216_0003911042"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-17 06:32",
+   "title": "내년에도 주택시장 위축…건설사 새 먹거리는 데이터센터",
+   "url": "https://www.newsis.com/view/NISX20261216_0003912149"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-17 06:32",
+   "title": "[단독] 주식 반토막 났는데…'신희타' 취소되고 청약 제한까지",
+   "url": "https://n.news.naver.com/mnews/article/079/0004221127?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-17 06:32",
+   "title": "올해 서울 아파트, 매매보다 월세가 더 올라",
+   "url": "https://n.news.naver.com/mnews/article/023/0004015791?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-17 06:32",
+   "title": "공공재개발도 평당 공사비 1000만원 넘봐… 주민 분담금 커질 판",
+   "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/17/3I2CF2KW45AGFE445WHPHFGZQ4/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-17 06:32",
+   "title": "반포가 또 달라진다… 신축 1만3000가구에 터미널 위 60층 빌딩까지",
+   "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/17/MPPAXN3XZBAYVHI6EZNJQBGQHA/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-17 06:32",
+   "title": "30년 넘은 아파트 285만가구, 한국은 규제에 묶이고 독일은 112만가구 늘린다",
+   "url": "https://www.fnnews.com/news/202612161424282969"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-17 06:32",
+   "title": "금감원·국책은행 서울 잔류 가닥… 총리가 23일 직접 발표",
+   "url": "https://n.news.naver.com/mnews/article/469/0000971893?sid=100"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-17 06:32",
+   "title": "토큰증권법 시행 50일 앞뒀는데…'조각투자' 발목 잡은 입법 공백",
+   "url": "https://www.news1.kr/finance/blockchain-fintech/6389161"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-17 06:32",
+   "title": "李, 자본시장 개혁에 민간 중용 기류…KRX 차기 이사장에 '이남우 회장' 급부상",
+   "url": "https://view.asiae.co.kr/article/2026121619290258592"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-17 06:32",
+   "title": "총액인수서 주선으로 한발 뺀 메리츠… 더시에나, 골프존카운티 인수 '진통'",
+   "url": "https://biz.chosun.com/stock/market_trend/2026/12/17/IGBY5PRYFZHLDB65QJUGGGMNTY/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-17 06:32",
+   "title": "금융위, 보험해약환급 준비금 규모 축소 추진",
+   "url": "https://www.donga.com/news/Economy/article/all/20261216/135213421/2"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-17 06:32",
+   "title": "'공모주 의무보유' 한 달 묶이니 손실 30%…기관 확약률 0%대 '뚝'",
+   "url": "https://www.news1.kr/finance/general-stock/6389305"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-17 06:32",
+   "title": "\"AI가 송금하고 분실신고까지\"…인터넷은행 3사, 안전장치 경쟁 본격화",
+   "url": "https://n.news.naver.com/mnews/article/629/0000562510?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-17 06:32",
+   "title": "금리 4%로 뛰자 \"주식 하느니 예금할래\"…고금리 특판에 조 단위 뭉칫돈",
+   "url": "https://www.newsis.com/view/NISX20261216_0003912185"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-17 06:32",
+   "title": "은행 대출 연체율 0.65%…10월 기준 10년 만에 최고",
+   "url": "https://n.news.naver.com/mnews/article/001/0016503896?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-17 06:32",
+   "title": "회계기준 위반 한주에이알티·셀바스헬스케어 등에 과징금…대우산업개발 전 경영진도 제재",
+   "url": "https://n.news.naver.com/mnews/article/123/0002396337?sid=101"
   }
  ],
- "updated_kst": "2026-12-16 21:42"
+ "updated_kst": "2026-12-17 06:32"
 }
