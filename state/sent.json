@@ -1554,7 +1554,127 @@
    "sent_kst": "2026-12-16 06:30",
    "title": "[단독]도수치료 제한하자… 건수 30%-진료비 70% 감소",
    "url": "https://www.donga.com/news/Society/article/all/20261216/135207435/2"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-16 10:22",
+   "title": "도심복합 최대 '강서 국회대로' 지구지정 임박…5973가구",
+   "url": "https://www.fnnews.com/news/202612160845218255"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-16 10:22",
+   "title": "\"서울보다 더 올랐다\" 경기 월세마저 역대 최고…수도권 세입자 비명",
+   "url": "https://n.news.naver.com/mnews/article/016/0002737505?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-16 10:22",
+   "title": "4424가구 은마 이주 내년 5월부터 추진…기간 두 배로 늘려",
+   "url": "https://www.hankyung.com/article/2026121626176"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-16 10:22",
+   "title": "돈 안 되는 사업 피했을 뿐인데…담합 조사에 건설업계 '부글부글'",
+   "url": "https://n.news.naver.com/mnews/article/119/0003166848?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-16 10:22",
+   "title": "LH 쪼개려다 첫 총파업 맞닥뜨린 정부…연내 개혁안 '안갯속'",
+   "url": "https://n.news.naver.com/mnews/article/119/0003166845?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-16 10:22",
+   "title": "삼성전자, 美 5위 주택 건설사에 가전 독점 공급",
+   "url": "https://www.sedaily.com/article/20127235?ref=naver"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-16 10:22",
+   "title": "㈜한화 건설부문, AI 데이터센터 시장 공략 강화…13개 프로젝트 수행",
+   "url": "https://n.news.naver.com/mnews/article/016/0002737552?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-16 10:22",
+   "title": "예보 캄보디아 프놈펜사무소 또 연장 기로…캄코시티 빼고도 830억 남아",
+   "url": "https://view.asiae.co.kr/article/2026121513251620835"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-16 10:22",
+   "title": "재건축 반대 동 빼고 간다…일부 동 제척 판결로 꽉 막힌 사업 '돌파구' 열린다",
+   "url": "https://www.housingherald.co.kr/news/articleView.html?idxno=63670"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-16 10:22",
+   "title": "돈 있어도 당첨은 '별 따기'…서울 청약서 밀려나는 50대 이상 중·고령층",
+   "url": "https://n.news.naver.com/mnews/article/119/0003166858?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-16 10:22",
+   "title": "보험사 배당 문턱 낮추나...금융당국, 53조 해약환급금준비금 손질",
+   "url": "https://n.news.naver.com/mnews/article/123/0002396259?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-16 10:22",
+   "title": "금감원은 무엇을 고치라고 했나...합병 공시 21건 뜯어보니",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053564?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-16 10:22",
+   "title": "신한 16조·우리 27조…'생산적 금융' 첫 성적표 뜯어보니",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053563?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-16 10:22",
+   "title": "흑자기업 상폐 구제·전자주총 의무화…새해 달라지는 증시제도",
+   "url": "https://www.hankyung.com/article/2026121520286"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-16 10:22",
+   "title": "토큰증권 제도화 D-50…뱅카우, 한우 투자계약증권 공모",
+   "url": "https://n.news.naver.com/mnews/article/030/0003497420?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-16 10:22",
+   "title": "[단독] PEF 7개 중 1개 설립보고 기한 넘겼다…유암코는 273일",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=681367"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-16 10:22",
+   "title": "은행 RWA 44조 더 불어난다…생산적금융에 바젤Ⅲ '복병'",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053561?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-16 10:22",
+   "title": "PG 정산자금 신탁 4조…'티메프 방지법'에 더 커지는 은행 수탁시장",
+   "url": "https://www.news1.kr/finance/bank/6388017"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-16 10:22",
+   "title": "[코스닥 리그제] 정은보의 승강제 구상…소외주에 국민성장펀드 지원요...",
+   "url": "https://dealsite.co.kr/articles/173611"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-16 10:22",
+   "title": "[국민성장펀드] 공급목표 상향에 기금채도 확대…산은, 추가 출연 변수...",
+   "url": "https://dealsite.co.kr/articles/174654"
   }
  ],
- "updated_kst": "2026-12-16 06:30"
+ "updated_kst": "2026-12-16 10:22"
 }
