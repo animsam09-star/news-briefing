@@ -1896,7 +1896,127 @@
    "sent_kst": "2026-12-17 10:20",
    "title": "주관사 없는 CB 5건…히스토리투자자문, 무인가 영업 논란",
    "url": "https://n.news.naver.com/mnews/article/008/0005456533?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-17 14:48",
+   "title": "서울 아파트값 3주째 하락, 낙폭 2배로… 3년 8개월 만에 최대",
+   "url": "https://n.news.naver.com/mnews/article/023/0004015957?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-17 14:48",
+   "title": "수도권 집 세놓고 지방 가면 月 463만원…李정부, 실거주 요건 완화",
+   "url": "https://n.news.naver.com/mnews/article/629/0000562645?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-17 14:48",
+   "title": "'국토부장관 권한↑' 시행령 개정…서울 전역 토허구역 사정권",
+   "url": "https://view.asiae.co.kr/article/2026121614420369056"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-17 14:48",
+   "title": "부울경, '동남권 6개년 발전전략' 발표",
+   "url": "https://www.newsis.com/view/NISX20261217_0003913180"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-17 14:48",
+   "title": "용산에 아파트 1,100가구 더 짓는댔는데…7개월째 표류하는 법안",
+   "url": "https://n.news.naver.com/mnews/article/215/0001276561?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-17 14:48",
+   "title": "멈춰선 PF에 '3兆 수혈'…미래에셋·캡스톤 등 10곳 뛴다 [fn마켓워치]",
+   "url": "https://www.fnnews.com/news/202612160815138197"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-17 14:48",
+   "title": "올해 착공 목표 미달한 국토부…'총동원' 외치면서도 '재초환 폐지'엔 선 긋기",
+   "url": "https://www.mk.co.kr/article/12236475"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-17 14:48",
+   "title": "16兆 매물 대기하는 오피스 시장…공공기관 지방 이전",
+   "url": "https://www.fnnews.com/news/202612170938123033"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-17 14:48",
+   "title": "허가받고 철거까지 했는데…리모델링 가로막는 '중복 안전진단'",
+   "url": "https://news.mtn.co.kr/article/2026121617141184662"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-17 14:48",
+   "title": "LH 공공재건축 5년 만에 첫 사업인가…광진 중곡 348가구로",
+   "url": "https://www.mk.co.kr/article/12236631"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-17 14:48",
+   "title": "기업도 가계도 빚 갚기 버겁다…중소법인 연체율 1% 돌파",
+   "url": "https://n.news.naver.com/mnews/article/123/0002396376?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-17 14:48",
+   "title": "금감원, 사업자대출 용도외유용 점검 확대…은행 내부통제 강화 주문",
+   "url": "https://n.news.naver.com/mnews/article/008/0005456737?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-17 14:48",
+   "title": "정보유출 제재 속도 '제각각'…롯데카드보다 늦어지는 신한·우리카드",
+   "url": "https://n.news.naver.com/mnews/article/030/0003498008?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-17 14:48",
+   "title": "금감원, 보험 상품 설명서 간소화하고 분쟁·민원 상시 점검",
+   "url": "https://biz.chosun.com/stock/finance/2026/12/17/42Y6HSLKXVDE5NYKT653DOGY74/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-17 14:48",
+   "title": "법안 지연에 금감원 민생특사경 '선제 정비'…이르면 3월 공식 출범",
+   "url": "https://www.newsis.com/view/NISX20261217_0003912998"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-17 14:48",
+   "title": "결국 4대 은행 모두 뚫렸다…금융권 보안 비상",
+   "url": "https://magazine.hankyung.com/business/article/202612176356b"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-17 14:48",
+   "title": "'MBK 홈플러스 사태' 공소청 첫 사건심의위 개최…기소 여부 논의",
+   "url": "https://www.newsis.com/view/NISX20261217_0003913253"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-17 14:48",
+   "title": "카카오뱅크, 241억 마스턴캐피탈 인수 확정…금융당국 승인",
+   "url": "https://www.news1.kr/finance/general-finance/6390139"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-17 14:48",
+   "title": "\"금융회사 독립이사, 정부 이익 우선 땐 주주에 연임 반대 권고\" [단독 인터뷰]",
+   "url": "https://n.news.naver.com/mnews/article/016/0002738303?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-17 14:48",
+   "title": "중소형 증권사 26곳도 유동성 규제…2031년까지 100% 맞춰야",
+   "url": "https://n.news.naver.com/mnews/article/138/0002252445?sid=101"
   }
  ],
- "updated_kst": "2026-12-17 10:20"
+ "updated_kst": "2026-12-17 14:48"
 }
