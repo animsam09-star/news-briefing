@@ -2,126 +2,6 @@
  "_comment": "슬롯 간 중복 발송 차단용 발송 이력. scripts/record_sent.py가 매 발송 후 갱신하고, 다음 슬롯의 collect.py가 읽어 같은 기사를 수집 단계에서 제외한다. 최근 96시간분만 보존.",
  "sent": [
   {
-   "slot": "evening",
-   "sent_kst": "2026-12-18 21:44",
-   "title": "서울서 전세 끼고 집 못 산다…‘갭투자 금지’ 내년 6월까지",
-   "url": "https://n.news.naver.com/mnews/article/016/0002739100?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-18 21:44",
-   "title": "서울 전역·경기 12곳 토허제 6개월 연장…동탄·기흥·구리 내년말까지",
-   "url": "https://n.news.naver.com/mnews/article/448/0000658338?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-18 21:44",
-   "title": "LH \"2030년까지 수도권에 전세임대주택 10.8만가구 공급\"",
-   "url": "https://n.news.naver.com/mnews/article/422/0000937738?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-18 21:44",
-   "title": "국토부·서울시 이어 국회도 리모델링 제도 개선 나선다",
-   "url": "https://news.mtn.co.kr/article/2026121816031061088"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-18 21:44",
-   "title": "10대 건설사 청약 성적표 보니... 청약 16만건 쓸어담은 '이 브랜드'",
-   "url": "https://www.fnnews.com/news/202612181412080317"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-18 21:44",
-   "title": "은마 30억·잠실주공5단지 40억 깨졌다…강남 재건축 ‘흔들’",
-   "url": "https://www.mk.co.kr/article/12237793"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-18 21:44",
-   "title": "고금리에 버티던 ‘영끌족’ 한계…서울 외곽 경매 급증",
-   "url": "https://www.mk.co.kr/article/12237744"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-18 21:44",
-   "title": "홈플러스 노리는 더와이즈, 우미건설과 손잡나 [시그널]",
-   "url": "https://www.sedaily.com/article/20128544?ref=naver"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-18 21:44",
-   "title": "경기도, 대형건설사 26곳과 지역건설산업 활성화 협약…수주·자재·고용 확대",
-   "url": "https://n.news.naver.com/mnews/article/666/0000137346?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-18 21:44",
-   "title": "과천경마공원 이전 논의 속도…경기도도 나섰다",
-   "url": "https://www.newsis.com/view/NISX20261218_0003915447"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-18 21:44",
-   "title": "지방 주담대 스트레스 DSR 완화 내년 6월까지 연장… 수도권은 3% 유지",
-   "url": "https://biz.chosun.com/stock/finance/2026/12/18/D526DP6ZPZEAJL5X5GVCRL2QYM/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-18 21:44",
-   "title": "BNK금융, 김태한 BNK경남은행장 연임 확정(종합)",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450391"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-18 21:44",
-   "title": "금융권 '약한 고리' 파고드는 AI 해킹… 금감원, 실전 훈련 정례화 주문",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515807"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-18 21:44",
-   "title": "[단독] 한투, 홈플러스 금융참여의향서 철회...\"참여 의사 없어\"",
-   "url": "https://n.news.naver.com/mnews/article/052/0002448862?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-18 21:44",
-   "title": "저축은행중앙회, 광고심의시스템 해킹…규모 확인 중",
-   "url": "https://n.news.naver.com/mnews/article/119/0003168212?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-18 21:44",
-   "title": "'특징주 선행매매'로 7억원 챙긴 전직 기자 징역 2년",
-   "url": "https://news.mtn.co.kr/article/2026121815484785221"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-18 21:44",
-   "title": "GA에 설계사 뺏기는 우체국보험…7년 만에 보상체계 손보나",
-   "url": "https://n.news.naver.com/mnews/article/119/0003168167?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-18 21:44",
-   "title": "\"보험중개사 부족하다\" 업계 요청에 난도 낮췄더니…합격자 74% 급증",
-   "url": "https://www.news1.kr/finance/insurance-card/6391934"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-18 21:44",
-   "title": "금융사마다 떼던 부채증명서, 21일부터 5000원에 통합 발급",
-   "url": "https://n.news.naver.com/mnews/article/016/0002739057?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-18 21:44",
-   "title": "은행권 중도상환수수료율 재산정 돌입⋯인하 가능성 무게",
-   "url": "https://n.news.naver.com/mnews/article/031/0001085372?sid=101"
-  },
-  {
    "slot": "morning",
    "sent_kst": "2026-12-20 06:36",
    "title": "고금리·보유세에 서울 아파트값 주춤…양도세 개편 전 매도 주목",
@@ -1494,7 +1374,127 @@
    "sent_kst": "2026-12-22 21:40",
    "title": "경남은행 노조, 독립 이사들에 \"부산은행과 합병 반대\" 촉구",
    "url": "https://n.news.naver.com/mnews/article/079/0004223028?sid=102"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-23 06:28",
+   "title": "불 꺼진 상가들… 공실률 13.7% '최악'",
+   "url": "https://n.news.naver.com/mnews/article/022/0004185184?sid=102"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-23 06:28",
+   "title": "한국은행마저 서울 떠난다면…부동산 전문가가 내다본 집값 변화",
+   "url": "https://www.newsis.com/view/NISX20261222_0003919071"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-23 06:28",
+   "title": "노조 '창사 첫 총파업' 벼르는데...LH 주택 공급 사업 차질 없을까",
+   "url": "https://n.news.naver.com/mnews/article/008/0005459183?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-23 06:28",
+   "title": "주택 공급 늘린다며 LH 분리…입법조사처 '공급 동력·공공성 약화'",
+   "url": "https://www.news1.kr/realestate/general/6395582"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-23 06:28",
+   "title": "건설사 10곳 정비사업 77조 원 잔치…'8년 연속' 1위 현대건설",
+   "url": "https://www.news1.kr/realestate/general/6395512"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-23 06:28",
+   "title": "서울 아파트 청약 60% 늘었는데 … 2년내 입주물량 '뚝'",
+   "url": "https://n.news.naver.com/mnews/article/031/0001086407?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-23 06:28",
+   "title": "서울 아파트 매매·임대 물량 증가 '올해 최대'",
+   "url": "https://www.kmib.co.kr/article/20261222502003"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-23 06:28",
+   "title": "1차 이전 때 전셋값 18% 뛴 세종… 내년 입주 예정 물량 '0'",
+   "url": "https://www.kmib.co.kr/article/20261222502005"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-23 06:28",
+   "title": "경주·대전·창원 노후 산단 3곳 재생사업…844억원 투입",
+   "url": "https://n.news.naver.com/mnews/article/016/0002740573?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-23 06:28",
+   "title": "서울역∼금천구청역 등 전국 12개 철도 지하화 추진",
+   "url": "https://www.kmib.co.kr/article/20261222502004"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-23 06:28",
+   "title": "2차 공공기관 지방이전 '디데이'…금융권 '전운' 속 대응 분수령",
+   "url": "https://www.newsis.com/view/NISX20261222_0003919880"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-23 06:28",
+   "title": "참호구축 안 된다더니…NH·Sh에 드리워진 '관치' 그림자",
+   "url": "https://n.news.naver.com/mnews/article/079/0004223055?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-23 06:28",
+   "title": "시총 미달 기업에 '3개월 더'…상폐 결정까지 최장 1년 3개월",
+   "url": "https://biz.chosun.com/stock/stock_general/2026/12/23/P6UL3GOQ2FEOHHOQZEOVNMMBZQ/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-23 06:28",
+   "title": "첫 야간 거래 정점은 아시아 한낮, 기술적 문제 없었다",
+   "url": "https://n.news.naver.com/mnews/article/023/0004017038?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-23 06:28",
+   "title": "\"STO 인프라 사활\"… 증권사 17곳, 504억 쏟는다",
+   "url": "https://n.news.naver.com/mnews/article/008/0005459141?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-23 06:28",
+   "title": "저신용자·청년 207만명에 31조 자금 지원",
+   "url": "https://n.news.naver.com/mnews/article/023/0004016973?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-23 06:28",
+   "title": "신용 700점대 14%, 900점대는 15%…8개월째 뒤틀린 카드론 금리",
+   "url": "https://www.joongang.co.kr/article/25489987"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-23 06:28",
+   "title": "국민연금 원칙 깨 개미 최대 피해… 내년 AI 주도주 바뀐다",
+   "url": "https://www.kmib.co.kr/article/20261222501742"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-23 06:28",
+   "title": "국내주식 장기투자자에 배당소득 분리과세 등 세제혜택 도입 추진",
+   "url": "https://www.donga.com/news/Economy/article/all/20261222/135250034/2"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-23 06:28",
+   "title": "\"연임에 증권사 대표까지\" 정상혁…'포스트 진옥동' 바짝 다가서나",
+   "url": "https://n.news.naver.com/mnews/article/629/0000564490?sid=101"
   }
  ],
- "updated_kst": "2026-12-22 21:40"
+ "updated_kst": "2026-12-23 06:28"
 }
