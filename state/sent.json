@@ -1494,7 +1494,127 @@
    "sent_kst": "2026-12-23 06:28",
    "title": "\"연임에 증권사 대표까지\" 정상혁…'포스트 진옥동' 바짝 다가서나",
    "url": "https://n.news.naver.com/mnews/article/629/0000564490?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-23 10:19",
+   "title": "공실 임대 5.7만가구 푼다지만, 서울은 단 2%…주거권 보장 4대 쟁점 [부동산360]",
+   "url": "https://n.news.naver.com/mnews/article/016/0002740694?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-23 10:19",
+   "title": "국토硏 \"지방 이전 공공기관 직원 59% 불만, 이전보단 정착이 관건\"",
+   "url": "https://n.news.naver.com/mnews/article/023/0004017057?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-23 10:19",
+   "title": "10억 이상 고가 매수가 58%…외국인 부동산 위법 의심 543건 적발",
+   "url": "https://magazine.hankyung.com/business/article/202612226104b"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-23 10:19",
+   "title": "[新회계제도 시대 개막] PF 부실, 영업손실로 올라온다…DL이앤씨·대우건설 직격탄",
+   "url": "https://dealsite.co.kr/articles/175057"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-23 10:19",
+   "title": "미국 상업용 부동산 투자심리 변화…롯데리츠·신한알파리츠에 미칠 영향은?",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516996"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-23 10:19",
+   "title": "[2026 건설실록⑦] PF 줄이고 수익성 높인 롯데건설…재무구조 개선 속도",
+   "url": "https://n.news.naver.com/mnews/article/031/0001086412?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-23 10:19",
+   "title": "[워크아웃 졸업반 태영건설] 허리띠 졸라맨 3년…판관비 25%·인력 23% 줄였다",
+   "url": "https://dealsite.co.kr/articles/174989"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-23 10:19",
+   "title": "연말 두 달새 1만5000가구 착공 준비…서울 정비사업 속도 붙었다 [코주부]",
+   "url": "https://www.sedaily.com/article/20129874?ref=naver"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-23 10:19",
+   "title": "[Invest]환헤지 급한 불 껐지만…해외자산 리츠 덮친 '고점 매입' 부메랑",
+   "url": "https://www.investchosun.com/site/data/html_dir/2026/12/22/2026122280150.html"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-23 10:19",
+   "title": "文정부 때도 버텼는데…서울 '20년 초과 보유' 매도인 110% 급증 [부동산360]",
+   "url": "https://n.news.naver.com/mnews/article/016/0002740616?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-23 10:19",
+   "title": "농협금융 차기 회장 인선…금융당국 전현직 고위관료 '3파전'",
+   "url": "https://www.newsis.com/view/NISX20261223_0003920465"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-23 10:19",
+   "title": "5대 은행 마지막 퍼즐 '농협은행장' 24일 윤곽…강태영 연임이냐, 새 인물 교체냐",
+   "url": "https://view.asiae.co.kr/article/2026122216032134490"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-23 10:19",
+   "title": "[30분 주총 바꾸자]④글래스루이스 부사장 \"韓 주총 쏠림, 日보다 심각…세가지 과제 남았다\"",
+   "url": "https://view.asiae.co.kr/article/2026121110032710186"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-23 10:19",
+   "title": "[Invest]2조 GPU 금융에도 끄떡없는 현대차…신평사 시선은 SKT·KT 등 통신사로",
+   "url": "https://www.investchosun.com/site/data/html_dir/2026/12/22/2026122280160.html"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-23 10:19",
+   "title": "'손보업 확장' 신한금융, 롯데손보 '계약 유지율'이 변수",
+   "url": "https://dealsite.co.kr/articles/175123"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-23 10:19",
+   "title": "꽉 막힌 금융권 인사…임기 끝난 생보·손보협회장, 후임 뽑을 위원회도 못 꾸려",
+   "url": "https://n.news.naver.com/mnews/article/023/0004017058?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-23 10:19",
+   "title": "[디지털자산법의 역설③] 은행이 키 쥔 스테이블코인…기술기업은 '들러리'?",
+   "url": "https://n.news.naver.com/mnews/article/119/0003169563?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-23 10:19",
+   "title": "주택기금 놓친 NH증권, 8.5조 고용보험기금서 반등할까",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053732?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-23 10:19",
+   "title": "車보험료 내리나…'차량 수리비' 부담은 여전",
+   "url": "https://view.asiae.co.kr/article/2026122216042148955"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-23 10:19",
+   "title": "한국앤컴퍼니, 지주 CVC 계열편입 늑장 신고…공정위 1년 반 만에 '경고'",
+   "url": "https://n.news.naver.com/mnews/article/031/0001086418?sid=101"
   }
  ],
- "updated_kst": "2026-12-23 06:28"
+ "updated_kst": "2026-12-23 10:19"
 }
