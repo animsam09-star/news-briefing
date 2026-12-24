@@ -2,102 +2,6 @@
  "_comment": "슬롯 간 중복 발송 차단용 발송 이력. scripts/record_sent.py가 매 발송 후 갱신하고, 다음 슬롯의 collect.py가 읽어 같은 기사를 수집 단계에서 제외한다. 최근 96시간분만 보존.",
  "sent": [
   {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-20 10:23",
-   "title": "\"실거주 혜택\" 내세운 세제개편, 종부세 5년간 '5조→10조' 2배 껑충",
-   "url": "https://www.hankyung.com/article/2026122007427"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-20 10:23",
-   "title": "서울교육청·LH, 강서구 옛 공항고 부지 '주교복합' 추진 협약",
-   "url": "https://n.news.naver.com/mnews/article/001/0016509438?sid=102"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-20 10:23",
-   "title": "재건축 공식 '더 많이' 대신 '더 고급'…공급 위축 우려[재초환 부과 초읽기③]",
-   "url": "https://www.newsis.com/view/NISX20261218_0003915495"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-20 10:23",
-   "title": "세종 아파트값 두 달 연속 상승…전셋값 6.45% 뛰고 공공기관 이전까지",
-   "url": "https://www.news1.kr/realestate/general/6391987"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-20 10:23",
-   "title": "반도체 클러스터 유치전 본격화…전남광주, 삼성·SK 투자계획 앞세워 승부수",
-   "url": "https://n.news.naver.com/mnews/article/030/0003498800?sid=102"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-20 10:23",
-   "title": "'붕괴 위험' 신노량진시장, 공공 비용으로 정비사업 전 우선 철거",
-   "url": "https://n.news.naver.com/mnews/article/016/0002739328?sid=102"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-20 10:23",
-   "title": "농협금융, 23일 차기 회장 면접…현직 금감원 임원 '이해충돌' 논란",
-   "url": "https://n.news.naver.com/mnews/article/422/0000938038?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-20 10:23",
-   "title": "[단독]대기업 잡으려 신용등급 높여줬나?…당국, 은행 신용평가 손질",
-   "url": "https://n.news.naver.com/mnews/article/008/0005457695?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-20 10:23",
-   "title": "금융위, 23일 양자보안 간담회...금융권 첫 공동대응",
-   "url": "https://n.news.naver.com/mnews/article/052/0002449348?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-20 10:23",
-   "title": "자사주 매입 한도 완화 한달…코스피 상장사 5곳만 활용",
-   "url": "https://n.news.naver.com/mnews/article/023/0004016392?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-20 10:23",
-   "title": "기촉법마저 일몰 위기…파병 연장안도 국회 파행에 표류",
-   "url": "https://n.news.naver.com/mnews/article/008/0005457699?sid=102"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-20 10:23",
-   "title": "에이티넘·한투파가 쏘아 올린 '메가 VC'…스케일업 자금 공백 메우나",
-   "url": "https://www.news1.kr/industry/sb-founded/6389343"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-20 10:23",
-   "title": "내년 실손보험료 8∼9%↑ 전망… 업계 \"5년간 10조원 적자\"",
-   "url": "https://biz.chosun.com/stock/finance/2026/12/20/6G522GEN4BCYVBQHCIUXXKVSHA/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-20 10:23",
-   "title": "500억 들여 코어뱅킹까지…기업銀, '디지털뱅킹 리빌딩 2단계' 내년 하반기 발주",
-   "url": "https://n.news.naver.com/mnews/article/138/0002252710?sid=105"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-20 10:23",
-   "title": "\"다시 차곡차곡 모아볼까\"…'적금의 부활' 5개월 새 3조 불었다[피난처 찾은 개미들②]",
-   "url": "https://www.newsis.com/view/NISX20261218_0003915693"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-20 10:23",
-   "title": "우리은행, 국민성장펀드 첫 태양광 사업 금융주선…5819억원 규모",
-   "url": "https://n.news.naver.com/mnews/article/119/0003168364?sid=101"
-  },
-  {
    "slot": "afternoon",
    "sent_kst": "2026-12-20 14:50",
    "title": "서울 장위·신림에 7천 세대 규모 주거단지 조성…을지로엔 49층 복합공간",
@@ -1974,7 +1878,127 @@
    "sent_kst": "2026-12-24 10:20",
    "title": "\"은행이 발행한 원화 스테이블코인…비자 플랫폼 통해 글로벌 유통 지원\" [人터뷰]",
    "url": "https://n.news.naver.com/mnews/article/016/0002741258?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-24 14:49",
+   "title": "174개 공공기관 2차 지방이전 확정…3.5만 명 지방행",
+   "url": "https://www.sedaily.com/article/20130636?ref=naver"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-24 14:49",
+   "title": "서울시, 올해 정비사업 3만1188호 착공 '목표 초과 달성'",
+   "url": "https://view.asiae.co.kr/article/2026122408225180501"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-24 14:49",
+   "title": "내년 초 서울 정비사업 17.5조 원 입찰…건설사 공사 규모보다 사업성",
+   "url": "https://www.donga.com/news/Economy/article/all/20261224/135261511/1"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-24 14:49",
+   "title": "[속보] 서울 아파트값 4주째 하락…양천·영등포도 꺾였다",
+   "url": "https://www.mk.co.kr/article/12242122"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-24 14:49",
+   "title": "공공기관 174곳 지방 간다는데…서울역·수서역에 쏠리는 눈 [시장톡]",
+   "url": "https://www.hankyung.com/article/2026122382096"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-24 14:49",
+   "title": "'1.7만+α' 온다는데 어디 사나…세종·오송·공주까지 뒤져도 전세 1...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002741461?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-24 14:49",
+   "title": "청년 순자산 11억 vs 1900만원...'부모 찬스' 부동산이 격차 벌렸다",
+   "url": "https://n.news.naver.com/mnews/article/008/0005459939?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-24 14:49",
+   "title": "창동역 일대 11만8000㎡ 숙박특화…왕십리·삼양사거리엔 719가구",
+   "url": "https://www.sedaily.com/article/20130738?ref=naver"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-24 14:49",
+   "title": "인천도시공사, 노후 주거지·역세권 '원도심 재생사업' 확대",
+   "url": "https://www.joongang.co.kr/article/25490532"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-24 14:49",
+   "title": "\"연 7%에 30억까지 가능\"…강남 고가주택 파고든 대부업체",
+   "url": "https://n.news.naver.com/mnews/article/016/0002741417?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-24 14:49",
+   "title": "강태영 NH농협은행장 1년 연임... 출범 이후 두 번째",
+   "url": "https://n.news.naver.com/mnews/article/469/0000973423?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-24 14:49",
+   "title": "김태한 경남은행장 \"통합 현실적 대안\" 입장에 전·현직 등 돌렸다",
+   "url": "https://www.sedaily.com/article/20130762?ref=naver"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-24 14:49",
+   "title": "새도약기금, 대부업권 매입가 올린다…대형 3곳, 채권 1조 매각 의사",
+   "url": "https://www.news1.kr/finance/general-finance/6397691"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-24 14:49",
+   "title": "개인사업자 대출 연체율 역대 최고…영세업자 빚 절반은 비은행권",
+   "url": "https://www.newsis.com/view/NISX20261224_0003922720"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-24 14:49",
+   "title": "은행연합회 해킹에 대출모집인 5.9만명 개인정보 유출",
+   "url": "https://n.news.naver.com/mnews/article/138/0002253297?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-24 14:49",
+   "title": "보험 불완전판매 막는다…GA 비교설명·부당승환 규제 강화 추진",
+   "url": "https://www.newsis.com/view/NISX20261224_0003922593"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-24 14:49",
+   "title": "넥스트레이드, 내년 1분기 거래 종목 630개로 확대…90개 신규 편입",
+   "url": "https://www.newsis.com/view/NISX20261224_0003923009"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-24 14:49",
+   "title": "빈 틈 없던 미래에셋도 뚫렸다…상장사면 다 겨누는 행동주의펀드",
+   "url": "https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480069.html"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-24 14:49",
+   "title": "'한은 세종行'에 국가 결제망 '3각 방어체계' 좌초 위기",
+   "url": "https://n.news.naver.com/mnews/article/016/0002741408?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-24 14:49",
+   "title": "\"부동산 투자한도 턱밑\"…김종민號 메리츠증권, 비부동산 IB 확대 시험대",
+   "url": "https://n.news.naver.com/mnews/article/138/0002253273?sid=101"
   }
  ],
- "updated_kst": "2026-12-24 10:20"
+ "updated_kst": "2026-12-24 14:49"
 }
