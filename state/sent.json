@@ -2,102 +2,6 @@
  "_comment": "슬롯 간 중복 발송 차단용 발송 이력. scripts/record_sent.py가 매 발송 후 갱신하고, 다음 슬롯의 collect.py가 읽어 같은 기사를 수집 단계에서 제외한다. 최근 96시간분만 보존.",
  "sent": [
   {
-   "slot": "morning",
-   "sent_kst": "2026-12-21 06:35",
-   "title": "금리 인상의 두 얼굴…거래 급감 뒤 공급 우려",
-   "url": "https://magazine.hankyung.com/money/article/202611171888c"
-  },
-  {
-   "slot": "morning",
-   "sent_kst": "2026-12-21 06:35",
-   "title": "대형건설사 정비사업 수주전 실종…강남 핵심지도 단독응찰",
-   "url": "https://www.news1.kr/realestate/general/6392159"
-  },
-  {
-   "slot": "morning",
-   "sent_kst": "2026-12-21 06:35",
-   "title": "갱신권 쓴 2만4000건 계약 만료… 내년 봄 전세난 우려",
-   "url": "https://www.kmib.co.kr/article/20261220501263"
-  },
-  {
-   "slot": "morning",
-   "sent_kst": "2026-12-21 06:35",
-   "title": "서울시, '미리내집' 823세대 모집… 마곡·방배 등 87개 단지",
-   "url": "https://n.news.naver.com/mnews/article/016/0002739523?sid=101"
-  },
-  {
-   "slot": "morning",
-   "sent_kst": "2026-12-21 06:35",
-   "title": "혁신도시 4곳 전월세 매물 208건뿐…2차 이전 앞두고 주거난 우려",
-   "url": "https://www.news1.kr/realestate/general/6392048"
-  },
-  {
-   "slot": "morning",
-   "sent_kst": "2026-12-21 06:35",
-   "title": "부산대저 공공주택지구 조성 속도…1만 7973가구 공급",
-   "url": "https://www.news1.kr/local/busan-gyeongnam/6392986"
-  },
-  {
-   "slot": "morning",
-   "sent_kst": "2026-12-21 06:35",
-   "title": "은행권 퇴직연금 첫 역성장에도 웃은 하나…'강성묵·하나증권' 시너지로 2위 도약 초읽기",
-   "url": "https://n.news.naver.com/mnews/article/468/0001288960?sid=101"
-  },
-  {
-   "slot": "morning",
-   "sent_kst": "2026-12-21 06:35",
-   "title": "[단독] 미래에셋 왜 이러나… 금리형 ETF 오류 뒤늦게 정정",
-   "url": "https://www.kmib.co.kr/article/20261220501404"
-  },
-  {
-   "slot": "morning",
-   "sent_kst": "2026-12-21 06:35",
-   "title": "'대어' 가뭄에 딜 소싱 경쟁… IPO 주관사 지각변동",
-   "url": "https://biz.chosun.com/stock/stock_general/2026/12/21/7XS3B2O4ORDVLOHBSL7IZ4TU6M/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-  },
-  {
-   "slot": "morning",
-   "sent_kst": "2026-12-21 06:35",
-   "title": "신한베트남 또 2억원대 횡령…본점은 두 달 넘게 몰랐다",
-   "url": "https://n.news.naver.com/mnews/article/001/0016510269?sid=101"
-  },
-  {
-   "slot": "morning",
-   "sent_kst": "2026-12-21 06:35",
-   "title": "[단독] 한양증권, 내년 주총서 'OK증권'으로 사명 변경 추진… 가면 벗는 OK금융",
-   "url": "https://biz.chosun.com/stock/market_trend/2026/12/21/XSTXNNPWJFDJTFDGN7YVYLXPEU/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-  },
-  {
-   "slot": "morning",
-   "sent_kst": "2026-12-21 06:35",
-   "title": "국민성장펀드 1호 투자 본격화…GP별 '주특기' 전면에",
-   "url": "https://n.news.naver.com/mnews/article/016/0002739505?sid=101"
-  },
-  {
-   "slot": "morning",
-   "sent_kst": "2026-12-21 06:35",
-   "title": "변동금리 오르자 5년 고정형으로…신규 주담대 절반 육박",
-   "url": "https://www.sedaily.com/article/20128890?ref=naver"
-  },
-  {
-   "slot": "morning",
-   "sent_kst": "2026-12-21 06:35",
-   "title": "[Biz & Now] 우리금융 조직개편, 영업추진그룹 신설",
-   "url": "https://www.joongang.co.kr/article/25489212"
-  },
-  {
-   "slot": "morning",
-   "sent_kst": "2026-12-21 06:35",
-   "title": "5대 은행 정기예금 70%가 기업 돈…반도체 호황에 달라진 판도",
-   "url": "https://n.news.naver.com/mnews/article/001/0016510287?sid=101"
-  },
-  {
-   "slot": "morning",
-   "sent_kst": "2026-12-21 06:35",
-   "title": "원화 강세에 다 싸 보여서…올 외화예금 16% 증가",
-   "url": "https://www.joongang.co.kr/article/25489219"
-  },
-  {
    "slot": "midmorning",
    "sent_kst": "2026-12-21 10:22",
    "title": "코람코 개발앵커리츠 첫 투자…마포 상수동 주택사업에 300억",
@@ -1998,7 +1902,91 @@
    "sent_kst": "2026-12-25 06:28",
    "title": "[단독] 法 \"이게 맞나\"지적에… 라덕연 일당 구형량 뒤늦게 높인 공소청",
    "url": "https://n.news.naver.com/mnews/article/469/0000973578?sid=102"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-25 10:20",
+   "title": "LH, 서울 도심복합사업 4곳 3조2,859억원 규모 복합사업참여자 선정",
+   "url": "https://www.housingherald.co.kr/news/articleView.html?idxno=63865"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-25 10:20",
+   "title": "[新회계제도 시대 개막] 영업이익 새 변수 '환율'…해외 진출 건설사 촉각",
+   "url": "https://dealsite.co.kr/articles/175223"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-25 10:20",
+   "title": "\"분양 늘린다\" 건설 CEO 9% 뿐…'닥공'엔 77%가 회의적 [부동산360]",
+   "url": "https://n.news.naver.com/mnews/article/016/0002741600?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-25 10:20",
+   "title": "\"美 디벨로퍼들 오겠다고 줄 서\"…韓 인프라 공기업, 미국에 첫 거점",
+   "url": "https://view.asiae.co.kr/article/2026122207223451294"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-25 10:20",
+   "title": "[2026 행동주의 분석] 회장은 살리고 이사회는 갈았다…BNK 주주들의 선택",
+   "url": "https://dealsite.co.kr/articles/175253"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-25 10:20",
+   "title": "[단독] \"급할 때 쓰려고 뚫었는데\"…비상금대출 한도 60% 넘게 썼다",
+   "url": "https://www.mk.co.kr/article/12242696"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-25 10:20",
+   "title": "4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화",
+   "url": "https://n.news.naver.com/mnews/article/001/0016520099?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-25 10:20",
+   "title": "KB증권, IB 3개 그룹서 2개로 재편...AI·디지털본부 대표 직속으로",
+   "url": "https://www.mk.co.kr/article/12242713"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-25 10:20",
+   "title": "\"잇단 해킹 여파에\"…국내 기업 사이버보험료 작년 추월",
+   "url": "https://n.news.naver.com/mnews/article/016/0002741622?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-25 10:20",
+   "title": "또 오르는 실손보험료, 5년 만에 최대 인상",
+   "url": "https://h21.hani.co.kr/arti/economy/economy_general/60345.html"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-25 10:20",
+   "title": "대출 비교도 챗GPT로…핀테크 중개시장 판도 바뀌나",
+   "url": "https://n.news.naver.com/mnews/article/119/0003170636?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-25 10:20",
+   "title": "토스인슈어런스, 설계사 확대·보호 '투트랙'…조직 내실화 속도",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=682388"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-25 10:20",
+   "title": "\"오늘은 이 고객에게 연락하세요\"…보험설계사 '사수' 된 AI",
+   "url": "https://www.news1.kr/finance/insurance-card/6398182"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-25 10:20",
+   "title": "TS인베, '아늑 에디션 서울 동대문' 호텔에 278억 투자 [시그널]",
+   "url": "https://www.sedaily.com/article/20131017?ref=naver"
   }
  ],
- "updated_kst": "2026-12-25 06:28"
+ "updated_kst": "2026-12-25 10:20"
 }
