@@ -2,228 +2,6 @@
  "_comment": "슬롯 간 중복 발송 차단용 발송 이력. scripts/record_sent.py가 매 발송 후 갱신하고, 다음 슬롯의 collect.py가 읽어 같은 기사를 수집 단계에서 제외한다. 최근 96시간분만 보존.",
  "sent": [
   {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-21 10:22",
-   "title": "코람코 개발앵커리츠 첫 투자…마포 상수동 주택사업에 300억",
-   "url": "https://www.hankyung.com/article/202612211926r"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-21 10:22",
-   "title": "[격변 2026] 강남 꺾이고 외곽도 주춤…주택공급은 여전히 숙제",
-   "url": "https://n.news.naver.com/mnews/article/119/0003168487?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-21 10:22",
-   "title": "2027년 1월 전국 아파트 1만426가구 입주…전월比 39% 감소",
-   "url": "https://www.news1.kr/realestate/general/6393156"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-21 10:22",
-   "title": "800조 호남권 반도체 클러스터 조성…대한민국 산업지도 바뀐다",
-   "url": "https://www.news1.kr/local/gwangju-jeonnam/6391725"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-21 10:22",
-   "title": "SK에코플랜트 완전자회사 편입…SK, 중복상장 할인 벗어나나",
-   "url": "https://n.news.naver.com/mnews/article/648/0000053677?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-21 10:22",
-   "title": "[2026 건설실록⑤] '수익성 회복' 대우건설, 가덕도·체코가 시험대",
-   "url": "https://n.news.naver.com/mnews/article/031/0001085597?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-21 10:22",
-   "title": "LH, 3기 신도시 도시조명 설계기준 마련…야간경관 품질 높인다",
-   "url": "https://n.news.naver.com/mnews/article/016/0002739604?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-21 10:22",
-   "title": "5대 은행, 내년 2월까지 영업점 37곳 통폐합",
-   "url": "https://n.news.naver.com/mnews/article/023/0004016574?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-21 10:22",
-   "title": "'우수 대부업자' 중복담보 의혹…캐피탈업계도 실태 파악",
-   "url": "https://n.news.naver.com/mnews/article/001/0016510289?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-21 10:22",
-   "title": "예보, 캄코시티 14년 만에 회수 종결…피해자 구제 열린다",
-   "url": "https://n.news.naver.com/mnews/article/008/0005457961?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-21 10:22",
-   "title": "은행만 돈 버는 IBK…KDB생명 인수가 해법 될까",
-   "url": "https://n.news.naver.com/mnews/article/243/0000107424?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-21 10:22",
-   "title": "'2000억 국제 소송전' 휘말린 KB국민은행",
-   "url": "https://www.kmib.co.kr/article/20261221500128"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-21 10:22",
-   "title": "IB 이익 41% 줄었는데 IB 수장이 '원톱'…KB증권의 승부수",
-   "url": "https://n.news.naver.com/mnews/article/243/0000107415?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-21 10:22",
-   "title": "[단독] K뷰티 열풍에 몸값 3배…웰투시, 엔코스 매각 시동",
-   "url": "https://www.hankyung.com/article/202612189004r"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-21 10:22",
-   "title": "헥토월렛원, 가상자산이전업 등록 완료",
-   "url": "https://www.newsis.com/view/NISX20261221_0003916819"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-21 10:22",
-   "title": "5대 은행 개인사업자 대출 연체액 2조3000억원 육박",
-   "url": "https://n.news.naver.com/mnews/article/030/0003498939?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-21 10:22",
-   "title": "오늘부터 부채증명서 통합 발급…개인회생·파산 문턱 낮춰",
-   "url": "https://n.news.naver.com/mnews/article/123/0002396575?sid=101"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-21 14:47",
-   "title": "비거주 1주택자 대출 제한 코앞… \"임대 유지하면 세제 혜택줘야\"",
-   "url": "https://n.news.naver.com/mnews/article/021/0002841500?sid=101"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-21 14:47",
-   "title": "분당 재건축·리모델링 주민단체 뭉쳤다…도시정비협회 설립 추진",
-   "url": "https://www.hankyung.com/article/202612212544O"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-21 14:47",
-   "title": "자영업 대출 연체액 45% 껑충…증가분 절반이 '부동산업'",
-   "url": "https://n.news.naver.com/mnews/article/029/0003065470?sid=101"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-21 14:47",
-   "title": "1월 전국 아파트 입주물량 39% 감소…서울 465가구 그쳐",
-   "url": "https://www.fnnews.com/news/202612211304502381"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-21 14:47",
-   "title": "학교 부지도 주택공급에 활용… LH 4곳에 1438가구 추진",
-   "url": "https://www.donga.com/news/Economy/article/all/20261221/135236744/1"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-21 14:47",
-   "title": "1기 신도시 특별정비구역 지정 가능물량 9만9000호로 대폭 확대",
-   "url": "https://www.mk.co.kr/article/12239131"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-21 14:47",
-   "title": "'3.4조' 잠실장미 현설에 현대·롯데 등 4개사…디에이치 굳히나 [기승집땅]",
-   "url": "https://news.mtn.co.kr/article/2026122113282350529"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-21 14:47",
-   "title": "\"강남보다 비싸도 간다\"…기업들 '성수동 쟁탈전'",
-   "url": "https://www.hankyung.com/article/202612187937r"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-21 14:47",
-   "title": "\"상가 빼고 갑시다\"…속도전 재건축 단지, 분리 추진 확산",
-   "url": "https://www.sedaily.com/article/20129122?ref=naver"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-21 14:47",
-   "title": "SH, 제52차 장기전세주택 1582가구 입주자 모집",
-   "url": "https://www.newsis.com/view/NISX20261221_0003917624"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-21 14:47",
-   "title": "현대차증권서 해킹 사고 발생…고객 1만9000여명 정보 유출(종합)",
-   "url": "https://www.newsis.com/view/NISX20261221_0003917610"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-21 14:47",
-   "title": "[단독] 강태영 NH농협은행장 1년 연임 성공",
-   "url": "https://news.mtn.co.kr/article/2026122111501839980"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-21 14:47",
-   "title": "한국거래소 차기 이사장 인선 시동…이르면 이번주 후보추천위",
-   "url": "https://n.news.naver.com/mnews/article/001/0016511529?sid=101"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-21 14:47",
-   "title": "OK금융, 예별손보 인수 난관 넘어…금융당국 \"심사 중단 없이 진행\"",
-   "url": "https://www.hankyung.com/article/202612176700r"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-21 14:47",
-   "title": "[KDB생명 매각] 산은, 1조 추가 출자…위험가중자산은 2.5조 증가",
-   "url": "https://dealsite.co.kr/articles/174910"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-21 14:47",
-   "title": "토스뱅크, 장외파생상품 거래 길 열렸다…인터넷은행 최초",
-   "url": "https://www.mk.co.kr/article/12239205"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-21 14:47",
-   "title": "산은 등 특수은행 경평 개편…내부통제 따로 평가한다",
-   "url": "https://view.asiae.co.kr/article/2026122107365377121"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-21 14:47",
-   "title": "정부, 2029년 가상자산 과세 준비 본격화…민관합동 워킹그룹 출범",
-   "url": "https://www.news1.kr/economy/trend/6393548"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-21 14:47",
-   "title": "애프터마켓 100일, 퇴근길보다 뜨거운 출근길…분당 거래대금 4.6배",
-   "url": "https://n.news.naver.com/mnews/article/030/0003499126?sid=101"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-21 14:47",
-   "title": "국세청, 대신증권 비정기 세무조사…전직 간부 주가조작 의혹 여파",
-   "url": "https://www.sedaily.com/article/20129234?ref=naver"
-  },
-  {
    "slot": "evening",
    "sent_kst": "2026-12-21 21:44",
    "title": "빠르면 내년 5월 GTX-A 전구간 뚫린다",
@@ -1986,7 +1764,97 @@
    "sent_kst": "2026-12-25 10:20",
    "title": "TS인베, '아늑 에디션 서울 동대문' 호텔에 278억 투자 [시그널]",
    "url": "https://www.sedaily.com/article/20131017?ref=naver"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-25 14:52",
+   "title": "강남 일원동·마포 성산동 1587가구 공급…단독주택지 아파트 허용",
+   "url": "https://www.newsis.com/view/NISX20261224_0003923718"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-25 14:52",
+   "title": "서울 아파트값 0.11% 하락…하락 자치구 12곳으로 확대",
+   "url": "https://www.sedaily.com/article/20131043?ref=naver"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-25 14:52",
+   "title": "1기 신도시 중 최다 물량 확보…고양시, 내년 일산신도시 재건축 속도 ...",
+   "url": "https://n.news.naver.com/mnews/article/031/0001087127?sid=102"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-25 14:52",
+   "title": "\"걸려도 남는 장사\"…'불법 증축' 부추기는 솜방망이 처벌",
+   "url": "https://www.newsis.com/view/NISX20261224_0003923567"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-25 14:52",
+   "title": "출근시간 10분 늘때마다 아파트값 24%씩 빠졌다",
+   "url": "https://n.news.naver.com/mnews/article/021/0002842537?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-25 14:52",
+   "title": "왜 유독 30대일까?…부동산 보유가구 비중 56.7%→44.5% '뚝'",
+   "url": "https://n.news.naver.com/mnews/article/016/0002741659?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-25 14:52",
+   "title": "[주간분양] 올해 마지막 청약 기회…전국 10곳서 3432가구 공급",
+   "url": "https://n.news.naver.com/mnews/article/119/0003170676?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-25 14:52",
+   "title": "5대 금융, 자본시장·AI·디지털자산 선점 경쟁",
+   "url": "https://www.mk.co.kr/article/12242793"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-25 14:52",
+   "title": "[미리 보는 2027]금융지주, 이자이익에 '축포'…순익 증가폭은 둔화",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053800?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-25 14:52",
+   "title": "코스닥 승강제에 사이드카 손질…달라지는 내년 증시",
+   "url": "https://n.news.naver.com/mnews/article/422/0000939698?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-25 14:52",
+   "title": "세 기수 건너뛴 '원포인트'…금융위 금정국장에 이동훈",
+   "url": "https://n.news.naver.com/mnews/article/030/0003500733?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-25 14:52",
+   "title": "월 1만원만 갚으면 100만원 대출…'민생지킴크레딧' 신설",
+   "url": "https://magazine.hankyung.com/business/article/202612225804b"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-25 14:52",
+   "title": "티맵 최대주주 바뀐다… 골드만삭스 6000억원에 인수",
+   "url": "https://news.mtn.co.kr/article/2026122511091620425"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-25 14:52",
+   "title": "“조직검사 하면 실명한다는데”…암보험금 8000만원 거절한 보험사 [어쩌다 세상이]",
+   "url": "https://www.mk.co.kr/article/12242797"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-25 14:52",
+   "title": "디지털엑스, 미래에셋컨설팅 대상 305억 유증 철회",
+   "url": "https://n.news.naver.com/mnews/article/119/0003170666?sid=101"
   }
  ],
- "updated_kst": "2026-12-25 10:20"
+ "updated_kst": "2026-12-25 14:52"
 }
