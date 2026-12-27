@@ -2,126 +2,6 @@
  "_comment": "슬롯 간 중복 발송 차단용 발송 이력. scripts/record_sent.py가 매 발송 후 갱신하고, 다음 슬롯의 collect.py가 읽어 같은 기사를 수집 단계에서 제외한다. 최근 96시간분만 보존.",
  "sent": [
   {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-23 10:19",
-   "title": "공실 임대 5.7만가구 푼다지만, 서울은 단 2%…주거권 보장 4대 쟁점 [부동산360]",
-   "url": "https://n.news.naver.com/mnews/article/016/0002740694?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-23 10:19",
-   "title": "국토硏 \"지방 이전 공공기관 직원 59% 불만, 이전보단 정착이 관건\"",
-   "url": "https://n.news.naver.com/mnews/article/023/0004017057?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-23 10:19",
-   "title": "10억 이상 고가 매수가 58%…외국인 부동산 위법 의심 543건 적발",
-   "url": "https://magazine.hankyung.com/business/article/202612226104b"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-23 10:19",
-   "title": "[新회계제도 시대 개막] PF 부실, 영업손실로 올라온다…DL이앤씨·대우건설 직격탄",
-   "url": "https://dealsite.co.kr/articles/175057"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-23 10:19",
-   "title": "미국 상업용 부동산 투자심리 변화…롯데리츠·신한알파리츠에 미칠 영향은?",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516996"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-23 10:19",
-   "title": "[2026 건설실록⑦] PF 줄이고 수익성 높인 롯데건설…재무구조 개선 속도",
-   "url": "https://n.news.naver.com/mnews/article/031/0001086412?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-23 10:19",
-   "title": "[워크아웃 졸업반 태영건설] 허리띠 졸라맨 3년…판관비 25%·인력 23% 줄였다",
-   "url": "https://dealsite.co.kr/articles/174989"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-23 10:19",
-   "title": "연말 두 달새 1만5000가구 착공 준비…서울 정비사업 속도 붙었다 [코주부]",
-   "url": "https://www.sedaily.com/article/20129874?ref=naver"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-23 10:19",
-   "title": "[Invest]환헤지 급한 불 껐지만…해외자산 리츠 덮친 '고점 매입' 부메랑",
-   "url": "https://www.investchosun.com/site/data/html_dir/2026/12/22/2026122280150.html"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-23 10:19",
-   "title": "文정부 때도 버텼는데…서울 '20년 초과 보유' 매도인 110% 급증 [부동산360]",
-   "url": "https://n.news.naver.com/mnews/article/016/0002740616?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-23 10:19",
-   "title": "농협금융 차기 회장 인선…금융당국 전현직 고위관료 '3파전'",
-   "url": "https://www.newsis.com/view/NISX20261223_0003920465"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-23 10:19",
-   "title": "5대 은행 마지막 퍼즐 '농협은행장' 24일 윤곽…강태영 연임이냐, 새 인물 교체냐",
-   "url": "https://view.asiae.co.kr/article/2026122216032134490"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-23 10:19",
-   "title": "[30분 주총 바꾸자]④글래스루이스 부사장 \"韓 주총 쏠림, 日보다 심각…세가지 과제 남았다\"",
-   "url": "https://view.asiae.co.kr/article/2026121110032710186"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-23 10:19",
-   "title": "[Invest]2조 GPU 금융에도 끄떡없는 현대차…신평사 시선은 SKT·KT 등 통신사로",
-   "url": "https://www.investchosun.com/site/data/html_dir/2026/12/22/2026122280160.html"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-23 10:19",
-   "title": "'손보업 확장' 신한금융, 롯데손보 '계약 유지율'이 변수",
-   "url": "https://dealsite.co.kr/articles/175123"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-23 10:19",
-   "title": "꽉 막힌 금융권 인사…임기 끝난 생보·손보협회장, 후임 뽑을 위원회도 못 꾸려",
-   "url": "https://n.news.naver.com/mnews/article/023/0004017058?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-23 10:19",
-   "title": "[디지털자산법의 역설③] 은행이 키 쥔 스테이블코인…기술기업은 '들러리'?",
-   "url": "https://n.news.naver.com/mnews/article/119/0003169563?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-23 10:19",
-   "title": "주택기금 놓친 NH증권, 8.5조 고용보험기금서 반등할까",
-   "url": "https://n.news.naver.com/mnews/article/648/0000053732?sid=101"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-23 10:19",
-   "title": "車보험료 내리나…'차량 수리비' 부담은 여전",
-   "url": "https://view.asiae.co.kr/article/2026122216042148955"
-  },
-  {
-   "slot": "midmorning",
-   "sent_kst": "2026-12-23 10:19",
-   "title": "한국앤컴퍼니, 지주 CVC 계열편입 늑장 신고…공정위 1년 반 만에 '경고'",
-   "url": "https://n.news.naver.com/mnews/article/031/0001086418?sid=101"
-  },
-  {
    "slot": "afternoon",
    "sent_kst": "2026-12-23 14:49",
    "title": "한국은행 등 174곳 지방 이전…수도권 남은 부지에 주택 공급 추진",
@@ -1326,7 +1206,121 @@
    "sent_kst": "2026-12-27 06:33",
    "title": "\"다른 상장사 지분 팔아라\"…비핵심 자산 처분 압박 확산[시그널]",
    "url": "https://www.sedaily.com/article/20131109?ref=naver"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-27 10:21",
+   "title": "부동산 34억원 있어야 상위 1%...상위 5% 기준선 15억1천만원",
+   "url": "https://n.news.naver.com/mnews/article/374/0000551433?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-27 10:21",
+   "title": "올해 9% 뛴 서울 집값, 내년에는 내릴까? 최대 변수는 금리",
+   "url": "https://n.news.naver.com/mnews/article/022/0004186066?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-27 10:21",
+   "title": "지방 아파트 절반 이상 20년 초과…대형 브랜드 아파트 존재감 '쑥'",
+   "url": "https://n.news.naver.com/mnews/article/119/0003170859?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-27 10:21",
+   "title": "'제일 두려운 건 미분양, 믿을 건 재건축'…건설 CEO 41%가 꼽은 돌파구 [부동산360]",
+   "url": "https://n.news.naver.com/mnews/article/016/0002741859?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-27 10:21",
+   "title": "세금 혜택에 매매 자유까지…리츠 배당투자 판 바뀐다[주末머니]",
+   "url": "https://n.news.naver.com/mnews/article/277/0005861142?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-27 10:21",
+   "title": "불 꺼진 상가를 노인돌봄센터로...공실·돌봄 함께 잡는다",
+   "url": "https://n.news.naver.com/mnews/article/052/0002452324?sid=102"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-27 10:21",
+   "title": "버팀목 기준 1억 높여도…서울 전세 4건 중 1건만 '4억 이하'",
+   "url": "https://n.news.naver.com/mnews/article/015/0005370037?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-27 10:21",
+   "title": "BIS \"전 세계 집값, 인플레 빼면 16분기 연속 하락…역대 최장\"",
+   "url": "https://n.news.naver.com/mnews/article/014/0005624828?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-27 10:21",
+   "title": "'집값상승 주범' 전세대출, 대상 느는데 예산 반토막…정부 \"이차보전 늘릴것\"",
+   "url": "https://n.news.naver.com/mnews/article/277/0005861146?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-27 10:21",
+   "title": "경영승계 독립성 요구 한 달…'금감원 2인자' 농협금융 낙점에 신뢰 흔들",
+   "url": "https://www.g-enews.com/view.php?ud=202612250646134315e30fcb1ba8_1"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-27 10:21",
+   "title": "금감원, 내년도 예산 14% 증가한 5503억원…정원 97명 늘어",
+   "url": "https://n.news.naver.com/mnews/article/003/0014407802?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-27 10:21",
+   "title": "새마을금고, 사기계좌 지급정지 요청 1년간 누락…정부 검사",
+   "url": "https://n.news.naver.com/mnews/article/001/0016521254?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-27 10:21",
+   "title": "정쟁 속 멈춰선 신탁업 혁신…당국, 세제부터 손본다",
+   "url": "https://n.news.naver.com/mnews/article/008/0005460426?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-27 10:21",
+   "title": "빚 1097조원 짊어진 자영업자…금리 0.25%p 오르면 이자 1.9조↑",
+   "url": "https://n.news.naver.com/mnews/article/029/0003066313?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-27 10:21",
+   "title": "'총량 리셋' 앞둔 은행들, 대출 문턱 낮춘다…남은 여력 2.2조",
+   "url": "https://n.news.naver.com/mnews/article/421/0009365880?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-27 10:21",
+   "title": "정부, 2조원 규모 중기퇴직연기금 벤처투자 허용 추진",
+   "url": "https://n.news.naver.com/mnews/article/001/0016521244?sid=102"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-27 10:21",
+   "title": "반값 할인에 움직인 1·2세대 실손…5세대 전환 한 달 새 23% 증가",
+   "url": "https://n.news.naver.com/mnews/article/029/0003066322?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-27 10:21",
+   "title": "건강보험 보장한도 손질 막바지…손해율 개선 기대에도 보험사 속앓이",
+   "url": "https://n.news.naver.com/mnews/article/008/0005460422?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-27 10:21",
+   "title": "10년 새 50곳 사라진 인천 은행 점포…내년에도 2곳 통폐합 예고",
+   "url": "https://n.news.naver.com/mnews/article/666/0000138280?sid=101"
   }
  ],
- "updated_kst": "2026-12-27 06:33"
+ "updated_kst": "2026-12-27 10:21"
 }
