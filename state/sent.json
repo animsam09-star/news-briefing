@@ -1308,7 +1308,127 @@
    "sent_kst": "2026-12-27 21:44",
    "title": "AI가 깨운 빅딜…M&A 40% 급증[시그널]",
    "url": "https://www.sedaily.com/article/20131290?ref=naver"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-28 06:30",
+   "title": "김포공항 때문에 높이 못 올렸는데…강서·양천 재건축에 숨통 트이나",
+   "url": "https://n.news.naver.com/mnews/article/008/0005460614?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-28 06:30",
+   "title": "보증금에 이자 부담까지…좁아지는 '월세 탈출구'",
+   "url": "https://n.news.naver.com/mnews/article/031/0001087288?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-28 06:30",
+   "title": "서울 아파트 '사자'보다 '팔자'…68주 만에 매도 우위 눈앞",
+   "url": "https://www.news1.kr/realestate/general/6399413"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-28 06:30",
+   "title": "\"32년째 짓다 만 건물\"…경기도 곳곳 '공사 중단 건축물' 53곳",
+   "url": "https://n.news.naver.com/mnews/article/666/0000138385?sid=102"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-28 06:30",
+   "title": "춘천, 4조원 규모 AI DC 품는다…코람코 컨소시엄 선정",
+   "url": "https://n.news.naver.com/mnews/article/654/0000219283?sid=102"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-28 06:30",
+   "title": "올해 서울 전셋값 9.9% 뛰었다…11년 만에 최대 상승",
+   "url": "https://www.newsis.com/view/NISX20261227_0003924884"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-28 06:30",
+   "title": "사무실 꽉 찬 여의도… 음식점 매출은 108억원 줄었다",
+   "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/28/FOQHLREY2VEUFALSXNJPTJMYLM/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-28 06:30",
+   "title": "경남도, 재개발·재건축 조합 표준정관 제정",
+   "url": "https://www.sedaily.com/article/20131423?ref=naver"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-28 06:30",
+   "title": "집 계약엔 AI, 교통비는 환급…경기도, '2027년 생활정책' 개편",
+   "url": "https://n.news.naver.com/mnews/article/030/0003501121?sid=102"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-28 06:30",
+   "title": "반포·방배·흑석·노량진…내년 서울 핵심지 분양 잇따라",
+   "url": "https://n.news.naver.com/mnews/article/008/0005460603?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-28 06:30",
+   "title": "정책은 세종, 감독은 서울…갈라지는 금융당국",
+   "url": "https://n.news.naver.com/mnews/article/417/0001169328?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-28 06:30",
+   "title": "은행 '빚 조정' 9만건… 원리금 감면, 100건 중 2건도 안 됐다",
+   "url": "https://n.news.naver.com/mnews/article/081/0003712661?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-28 06:30",
+   "title": "兆단위 M&A 이끈 삼일, 금융·회계자문 1위…김앤장 법률 독주 [시그널]",
+   "url": "https://www.sedaily.com/article/20131402?ref=naver"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-28 06:30",
+   "title": "삼성證, 사상 첫 IPO 1위…'빅3 강호' 꺾었다 [시그널]",
+   "url": "https://www.sedaily.com/article/20131311?ref=naver"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-28 06:30",
+   "title": "외국인 코스피 비중 8개월來 최저…삼성전자는 17년 만에 최저 [이런국장 저런주식]",
+   "url": "https://www.sedaily.com/article/20131294?ref=naver"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-28 06:30",
+   "title": "골드만 품에 안긴 티맵… IPO 재시동 거나",
+   "url": "https://n.news.naver.com/mnews/article/008/0005460590?sid=105"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-28 06:30",
+   "title": "'유일 유임' 강태영 농협은행장…단임 관행 깨고 첫 '3년 행장' 길 열었다 [SS금융]",
+   "url": "https://n.news.naver.com/mnews/article/468/0001290197?sid=101"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-28 06:30",
+   "title": "신계약 줄어드는 생보사, 고령사회 '생존 급여금' 부담은 급증",
+   "url": "https://biz.chosun.com/stock/finance/2026/12/28/XOWNRMXVGRF35J27M4K52XGMHA/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-28 06:30",
+   "title": "예가람저축銀, 해킹 피해 고객에 금리 혜택 검토...금융권 보상책 고심",
+   "url": "https://www.fnnews.com/news/202612252144172336"
+  },
+  {
+   "slot": "morning",
+   "sent_kst": "2026-12-28 06:30",
+   "title": "은행도 양극화… 지방은행 부실채권 비율 시중은행의 3배",
+   "url": "https://n.news.naver.com/mnews/article/023/0004017783?sid=101"
   }
  ],
- "updated_kst": "2026-12-27 21:44"
+ "updated_kst": "2026-12-28 06:30"
 }
