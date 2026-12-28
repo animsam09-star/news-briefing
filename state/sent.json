@@ -2,126 +2,6 @@
  "_comment": "슬롯 간 중복 발송 차단용 발송 이력. scripts/record_sent.py가 매 발송 후 갱신하고, 다음 슬롯의 collect.py가 읽어 같은 기사를 수집 단계에서 제외한다. 최근 96시간분만 보존.",
  "sent": [
   {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-24 14:49",
-   "title": "174개 공공기관 2차 지방이전 확정…3.5만 명 지방행",
-   "url": "https://www.sedaily.com/article/20130636?ref=naver"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-24 14:49",
-   "title": "서울시, 올해 정비사업 3만1188호 착공 '목표 초과 달성'",
-   "url": "https://view.asiae.co.kr/article/2026122408225180501"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-24 14:49",
-   "title": "내년 초 서울 정비사업 17.5조 원 입찰…건설사 공사 규모보다 사업성",
-   "url": "https://www.donga.com/news/Economy/article/all/20261224/135261511/1"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-24 14:49",
-   "title": "[속보] 서울 아파트값 4주째 하락…양천·영등포도 꺾였다",
-   "url": "https://www.mk.co.kr/article/12242122"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-24 14:49",
-   "title": "공공기관 174곳 지방 간다는데…서울역·수서역에 쏠리는 눈 [시장톡]",
-   "url": "https://www.hankyung.com/article/2026122382096"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-24 14:49",
-   "title": "'1.7만+α' 온다는데 어디 사나…세종·오송·공주까지 뒤져도 전세 1...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002741461?sid=101"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-24 14:49",
-   "title": "청년 순자산 11억 vs 1900만원...'부모 찬스' 부동산이 격차 벌렸다",
-   "url": "https://n.news.naver.com/mnews/article/008/0005459939?sid=101"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-24 14:49",
-   "title": "창동역 일대 11만8000㎡ 숙박특화…왕십리·삼양사거리엔 719가구",
-   "url": "https://www.sedaily.com/article/20130738?ref=naver"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-24 14:49",
-   "title": "인천도시공사, 노후 주거지·역세권 '원도심 재생사업' 확대",
-   "url": "https://www.joongang.co.kr/article/25490532"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-24 14:49",
-   "title": "\"연 7%에 30억까지 가능\"…강남 고가주택 파고든 대부업체",
-   "url": "https://n.news.naver.com/mnews/article/016/0002741417?sid=101"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-24 14:49",
-   "title": "강태영 NH농협은행장 1년 연임... 출범 이후 두 번째",
-   "url": "https://n.news.naver.com/mnews/article/469/0000973423?sid=101"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-24 14:49",
-   "title": "김태한 경남은행장 \"통합 현실적 대안\" 입장에 전·현직 등 돌렸다",
-   "url": "https://www.sedaily.com/article/20130762?ref=naver"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-24 14:49",
-   "title": "새도약기금, 대부업권 매입가 올린다…대형 3곳, 채권 1조 매각 의사",
-   "url": "https://www.news1.kr/finance/general-finance/6397691"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-24 14:49",
-   "title": "개인사업자 대출 연체율 역대 최고…영세업자 빚 절반은 비은행권",
-   "url": "https://www.newsis.com/view/NISX20261224_0003922720"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-24 14:49",
-   "title": "은행연합회 해킹에 대출모집인 5.9만명 개인정보 유출",
-   "url": "https://n.news.naver.com/mnews/article/138/0002253297?sid=101"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-24 14:49",
-   "title": "보험 불완전판매 막는다…GA 비교설명·부당승환 규제 강화 추진",
-   "url": "https://www.newsis.com/view/NISX20261224_0003922593"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-24 14:49",
-   "title": "넥스트레이드, 내년 1분기 거래 종목 630개로 확대…90개 신규 편입",
-   "url": "https://www.newsis.com/view/NISX20261224_0003923009"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-24 14:49",
-   "title": "빈 틈 없던 미래에셋도 뚫렸다…상장사면 다 겨누는 행동주의펀드",
-   "url": "https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480069.html"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-24 14:49",
-   "title": "'한은 세종行'에 국가 결제망 '3각 방어체계' 좌초 위기",
-   "url": "https://n.news.naver.com/mnews/article/016/0002741408?sid=101"
-  },
-  {
-   "slot": "afternoon",
-   "sent_kst": "2026-12-24 14:49",
-   "title": "\"부동산 투자한도 턱밑\"…김종민號 메리츠증권, 비부동산 IB 확대 시험대",
-   "url": "https://n.news.naver.com/mnews/article/138/0002253273?sid=101"
-  },
-  {
    "slot": "evening",
    "sent_kst": "2026-12-24 21:42",
    "title": "여의도·용산 公기관 땅, LH가 사들여 주택공급",
@@ -1302,7 +1182,127 @@
    "sent_kst": "2026-12-28 10:22",
    "title": "31조원 카드채 만기 온다 카드사 CEO들의 새해 첫 과제는 '자금 조달'",
    "url": "https://n.news.naver.com/mnews/article/243/0000107653?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-28 14:50",
+   "title": "서울 재건축부담금 조합원당 1.7억 추산… 시, 재초환 재검토 촉구",
+   "url": "https://n.news.naver.com/mnews/article/469/0000973996?sid=102"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-28 14:50",
+   "title": "내년 서울 분양 3만가구…반포 1801가구 1월 첫 출격",
+   "url": "https://www.news1.kr/realestate/general/6398215"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-28 14:50",
+   "title": "iM뱅크, 주택금융공사 PF 리파이낸싱 1호 사업장 금융 지원",
+   "url": "https://n.news.naver.com/mnews/article/417/0001169388?sid=102"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-28 14:50",
+   "title": "청약 경쟁률 상위 30곳 중 22곳 역세권…1월 신규 분양 잇따라",
+   "url": "https://www.newsis.com/view/NISX20261228_0003925131"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-28 14:50",
+   "title": "\"우리 동네에 새집 얼마나 들어설까\"…서울시, 주택정보 7종 공개",
+   "url": "https://n.news.naver.com/mnews/article/138/0002253500?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-28 14:50",
+   "title": "건설 경기 한파에 건설업 종사자 5년 새 30만9000명 감소, 고령화로 보건...",
+   "url": "https://n.news.naver.com/mnews/article/023/0004017891?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-28 14:50",
+   "title": "HUG, 30일부터 든든전세주택 900가구 입주자 모집…역대 최대",
+   "url": "https://www.news1.kr/realestate/general/6400314"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-28 14:50",
+   "title": "'1.7만명+α' 세종시 이동…오송·공주 뒤져도 전세 1500건 안돼",
+   "url": "https://n.news.naver.com/mnews/article/016/0002742296?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-28 14:50",
+   "title": "청년이 제안한 청약 '결혼 페널티' 완화 대책, 정책에 반영",
+   "url": "https://www.newsis.com/view/NISX20261228_0003925326"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-28 14:50",
+   "title": "종부세 '신규 면세' 주택 4채 중 3채는 서울, 그중 1채는 강남3구에 있다",
+   "url": "https://n.news.naver.com/mnews/article/665/0000008859?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-28 14:50",
+   "title": "대형 GA 10곳 중 7곳 내부통제 '취약·위험'…금감원 감독 강화",
+   "url": "https://n.news.naver.com/mnews/article/138/0002253492?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-28 14:50",
+   "title": "금융감독원 신임 부원장에 안창국·서재완 임명",
+   "url": "https://n.news.naver.com/mnews/article/138/0002253496?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-28 14:50",
+   "title": "보험사 해약환급금준비금 적립 부담 완화…39조원 환입 효과",
+   "url": "https://n.news.naver.com/mnews/article/016/0002742353?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-28 14:50",
+   "title": "BNK, 산업금융 컨트롤타워 만든다…2027년 조직개편",
+   "url": "https://n.news.naver.com/mnews/article/016/0002742363?sid=102"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-28 14:50",
+   "title": "케이기술투자, 1000억 블라인드펀드 추진…운용자산 1조원 목표",
+   "url": "https://news.mtn.co.kr/article/2026122811461686758"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-28 14:50",
+   "title": "규제 샌드박스서 자본시장으로…증권 발행·유통 판이 바뀐다",
+   "url": "https://n.news.naver.com/mnews/article/243/0000107666?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-28 14:50",
+   "title": "하위법규 확정 앞둔 토큰증권…내년 2월 개막 앞두고 '상품 경쟁' 본...",
+   "url": "https://n.news.naver.com/mnews/article/243/0000107665?sid=101"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-28 14:50",
+   "title": "금융보안원, AI 해킹 대응 강화…침해사고 조사팀 1개→2개",
+   "url": "https://view.asiae.co.kr/article/2026122814024071628"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-28 14:50",
+   "title": "토스도 해킹 피해…토스뱅크 등 인터넷은행 3사 보안 괜찮나",
+   "url": "https://www.newsis.com/view/NISX20261228_0003925793"
+  },
+  {
+   "slot": "afternoon",
+   "sent_kst": "2026-12-28 14:50",
+   "title": "고팍스, 한 달여 만에 가상자산 입출금·매도 주문 재개(종합)",
+   "url": "https://n.news.naver.com/mnews/article/001/0016523384?sid=101"
   }
  ],
- "updated_kst": "2026-12-28 10:22"
+ "updated_kst": "2026-12-28 14:50"
 }
