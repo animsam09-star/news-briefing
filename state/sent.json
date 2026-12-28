@@ -2,126 +2,6 @@
  "_comment": "슬롯 간 중복 발송 차단용 발송 이력. scripts/record_sent.py가 매 발송 후 갱신하고, 다음 슬롯의 collect.py가 읽어 같은 기사를 수집 단계에서 제외한다. 최근 96시간분만 보존.",
  "sent": [
   {
-   "slot": "evening",
-   "sent_kst": "2026-12-24 21:42",
-   "title": "여의도·용산 公기관 땅, LH가 사들여 주택공급",
-   "url": "https://www.hankyung.com/article/2026122414201"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-24 21:42",
-   "title": "PF대출 대신 회사채… HUG, 임대리츠 금리부담 낮춘다",
-   "url": "https://www.fnnews.com/news/202612231403501404"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-24 21:42",
-   "title": "2만명 오는 세종·원주 입주물량 '1%'…청사 후보지 벌써 신고가",
-   "url": "https://www.sedaily.com/article/20130947?ref=naver"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-24 21:42",
-   "title": "반도체·주택 공사 늘자…3분기 건설공사 계약액 77조원",
-   "url": "https://n.news.naver.com/mnews/article/031/0001086999?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-24 21:42",
-   "title": "한국은행 부지에 아파트?…공공기관 이전적지 중 어디를 택지로?",
-   "url": "https://news.mtn.co.kr/article/2026122414565744054"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-24 21:42",
-   "title": "중동 1기 신도시 재건축 탄력…부천시, 정비물량 2만3568호 확보",
-   "url": "https://n.news.naver.com/mnews/article/008/0005460009?sid=102"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-24 21:42",
-   "title": "아파트 4채중 1채 '30년 초과'… 정비사업 늦추면 슬럼화 우려",
-   "url": "https://www.fnnews.com/news/202612241806371025"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-24 21:42",
-   "title": "'수천억 사옥 부지'는 어떻게…\"일단 팔아 이전 비용으로\"",
-   "url": "https://n.news.naver.com/mnews/article/437/0000527293?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-24 21:42",
-   "title": "서울 한복판 축구장 8개 크기 부지 생겨, 신규 주택 공급지로 주목",
-   "url": "https://www.sedaily.com/article/20130945?ref=naver"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-24 21:42",
-   "title": "SK하이닉스, 강남에 신사옥 짓는다…11년 만 복귀 추진",
-   "url": "https://www.sedaily.com/article/20130788?ref=naver"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-24 21:42",
-   "title": "KB금융, 7개 사업부문총괄 신설…조직은 혁신·인사는 세대교체 속 안정",
-   "url": "https://www.fnnews.com/news/202612241703070859"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-24 21:42",
-   "title": "최태원·노소영, 재산분할 9440억 확정…비자금 빼고 SK 넣고",
-   "url": "https://n.news.naver.com/mnews/article/648/0000053784?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-24 21:42",
-   "title": "한국거래소, 차기 이사장 선임 위한 후보추천위 구성 완료",
-   "url": "https://n.news.naver.com/mnews/article/001/0016519435?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-24 21:42",
-   "title": "[단독] 키움증권, 부채비율 550% 넘는 최윤 회장 대부업체에 304억 신용보강",
-   "url": "https://n.news.naver.com/mnews/article/138/0002253309?sid=101"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-24 21:42",
-   "title": "메모리로 번 돈, AI에 투자… SK하닉, 13조4천억 펀드 출자",
-   "url": "https://www.fnnews.com/news/202612241810209936"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-24 21:42",
-   "title": "골드만삭스, 티맵모빌리티 인수 본계약 체결",
-   "url": "https://www.hankyung.com/article/2026122414251"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-24 21:42",
-   "title": "현대해상, 33년 보험통 '이석현'과 리스크 전략가 '정경선'…경영 체질 개선 이끈다",
-   "url": "https://magazine.hankyung.com/business/article/202612241045b"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-24 21:42",
-   "title": "[위클리크립토] FIU, 스테이블코인 발행사에도 자금세탁방지 의무 추진",
-   "url": "https://it.donga.com/110242/"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-24 21:42",
-   "title": "\"이자장사 힘드네\" 은행 예대차 1%P 깨져",
-   "url": "https://www.mk.co.kr/article/12242568"
-  },
-  {
-   "slot": "evening",
-   "sent_kst": "2026-12-24 21:42",
-   "title": "개인사업자 연체율 1.16% 역대 최고…20대 청년 제일 높아",
-   "url": "https://n.news.naver.com/mnews/article/081/0003712037?sid=101"
-  },
-  {
    "slot": "morning",
    "sent_kst": "2026-12-25 06:28",
    "title": "내년 입주 '0'인데 1만7000명 온다…세종 전셋값 상승률 1위",
@@ -1302,7 +1182,115 @@
    "sent_kst": "2026-12-28 14:50",
    "title": "고팍스, 한 달여 만에 가상자산 입출금·매도 주문 재개(종합)",
    "url": "https://n.news.naver.com/mnews/article/001/0016523384?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-28 21:43",
+   "title": "선분양 규제 강화 예고한 정부… 15개월 만에 제도 재검토",
+   "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/28/DPAJKEGL7ZHUFAY5YN5KH6ZV7A/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-28 21:43",
+   "title": "3기 신도시 1만 가구 착공 4개월 앞당긴다",
+   "url": "https://www.hankyung.com/article/2026122864311"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-28 21:43",
+   "title": "서울 내년 입주 30% 급감…한숨 커지는 세입자",
+   "url": "https://www.sedaily.com/article/20131756?ref=naver"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-28 21:43",
+   "title": "서부선, 사업비 2조3천억에도 응찰 '0'…결국 재정사업으로",
+   "url": "https://www.hani.co.kr/arti/area/capital/1294035.html"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-28 21:43",
+   "title": "역대급 수주 vs 역대급 폐업…건설업계 양극화 더 심화",
+   "url": "https://news.mtn.co.kr/article/2026122816091931422"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-28 21:43",
+   "title": "보편형 임대 3만가구, 문턱은 낮췄지만… \"내년 물량 한계\"",
+   "url": "https://www.donga.com/news/Economy/article/all/20261228/135279443/2"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-28 21:43",
+   "title": "내년 도시정비사업, 100조 '큰 장' 선다",
+   "url": "https://www.sedaily.com/article/20131760?ref=naver"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-28 21:43",
+   "title": "목동·여의도 '2차전'에 송파·분당도…4월까지 1조 이상만 12곳",
+   "url": "https://www.sedaily.com/article/20131759?ref=naver"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-28 21:43",
+   "title": "황병우 iM금융 회장 연임…\"시중금융그룹 안착 적임자\"",
+   "url": "https://www.hankyung.com/article/2026122868521"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-28 21:43",
+   "title": "'임명 반대' 노조 반발…첫 출근도 못한 금감원 수석부원장",
+   "url": "https://news.mtn.co.kr/article/2026122816100234756"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-28 21:43",
+   "title": "금감원, 4대 금융지주 은행장 인선 점검…'농협금융 제외' 뒷말",
+   "url": "https://n.news.naver.com/mnews/article/469/0000974084?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-28 21:43",
+   "title": "교보증권도 해킹 피해…고객·임직원 992명 개인정보 유출",
+   "url": "https://biz.chosun.com/stock/stock_general/2026/12/28/LHMT2VBIJFEPDARYVYM6AB44QM/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-28 21:43",
+   "title": "4대 은행에 토스까지 뚫렸다…올해 개인정보 유출만 759만건",
+   "url": "https://www.hankyung.com/article/202612286342i"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-28 21:43",
+   "title": "'경남은행장 퇴진'에 전직 임직원까지 나서…직원 99% 하루 만에 서명",
+   "url": "https://n.news.naver.com/mnews/article/016/0002742457?sid=102"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-28 21:43",
+   "title": "배재규 한국투자신탁운용 대표 내정...5연임 수순",
+   "url": "https://n.news.naver.com/mnews/article/008/0005461080?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-28 21:43",
+   "title": "동남아서 美·유럽으로…달라진 보험사 M&A",
+   "url": "https://www.hankyung.com/article/2026122864981"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-28 21:43",
+   "title": "금융당국, '양자컴퓨터 해킹을 막아라'…암호 새로 바꾼다",
+   "url": "https://www.khan.co.kr/article/202612281554011"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2026-12-28 21:43",
+   "title": "영문공시 늘리면 깎아주던 불성실공시 벌점… 혜택 절반으로",
+   "url": "https://biz.chosun.com/stock/stock_general/2026/12/28/EDDJP6O47ZEBRC2MVUBN3T3LKM/?utm_source=naver&utm_medium=original&utm_campaign=biz"
   }
  ],
- "updated_kst": "2026-12-28 14:50"
+ "updated_kst": "2026-12-28 21:43"
 }
