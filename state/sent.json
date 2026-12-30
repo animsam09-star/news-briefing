@@ -1524,7 +1524,115 @@
    "sent_kst": "2026-12-30 06:29",
    "title": "\"운전자보험 있죠?\"… 변호사비 5배 '모럴해저드'",
    "url": "https://n.news.naver.com/mnews/article/081/0003713356?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-30 10:19",
+   "title": "정부가 늦게 사줬는데 세금은 사업자 몫?… 공공매입 '잔금 시점' 함정",
+   "url": "https://n.news.naver.com/mnews/article/029/0003066977?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-30 10:19",
+   "title": "유산청 \"한양의 수도성곽' 지구 밖 개발은 세계유산영향평가 대상 아니다\"",
+   "url": "https://n.news.naver.com/mnews/article/421/0009371595?sid=103"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-30 10:19",
+   "title": "LH, 올해 직접시행 목표 134% 달성… 내년 2만3000가구로 확대",
+   "url": "https://n.news.naver.com/mnews/article/366/0001214786?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-30 10:19",
+   "title": "LH, 김포아라 등 7만2700가구 설계 공모…\"10·29 대책 후속조치\"",
+   "url": "https://n.news.naver.com/mnews/article/014/0005626415?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-30 10:19",
+   "title": "서울 전세난 2028년까지 비상…입주 물량 3배 규모 '이주 폭탄'",
+   "url": "https://n.news.naver.com/mnews/article/421/0009371790?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-30 10:19",
+   "title": "재정 지원에도 사업성 확보 난항…모듈러주택 발주 주춤[집슐랭]",
+   "url": "https://n.news.naver.com/mnews/article/011/0004697820?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-30 10:19",
+   "title": "[허윤홍 2.0] 짓는 GS건설, 갖는 ㈜GS…동해 AIDC 공사비 엇갈린 셈법",
+   "url": "https://dealsite.co.kr/articles/175412"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-30 10:19",
+   "title": "[오늘 부동산] 잠실주공5단지 재초환 부담금 1조968억원 통지",
+   "url": "https://n.news.naver.com/mnews/article/119/0003172027?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-30 10:19",
+   "title": "법원, MBK·영풍의 고려아연 이사 직무집행정지 가처분 전부 기각",
+   "url": "https://n.news.naver.com/mnews/article/243/0000107729?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-30 10:19",
+   "title": "한화첨단소재 매각 본격화…해외 PEF만 관심, 2.5兆 눈높이 조율이 관건",
+   "url": "https://www.investchosun.com/site/data/html_dir/2026/12/29/2026122980117.html"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-30 10:19",
+   "title": "'정보보호·포용금융·AX'…4대 금융지주 조직개편으로 본 2027년 경영 전략",
+   "url": "https://n.news.naver.com/mnews/article/421/0009371541?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-30 10:19",
+   "title": "더 풀어달라는 은행들…바젤위 평가 앞두고 깊어지는 금감원 고민",
+   "url": "https://www.investchosun.com/site/data/html_dir/2026/12/29/2026122980136.html"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-30 10:19",
+   "title": "연간 목표를 4월에?...은행권, 새해 가계대출 총량 빨리 정해달라",
+   "url": "https://n.news.naver.com/mnews/article/008/0005461779?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-30 10:19",
+   "title": "내년 보험수수료 분급제·기본자본비율 규제 시행",
+   "url": "https://n.news.naver.com/mnews/article/030/0003502142?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-30 10:19",
+   "title": "[보험 규제 손질] 준비금 부담 더는 생보 빅3…배당 여력은 '온도차'",
+   "url": "https://dealsite.co.kr/articles/175477"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-30 10:19",
+   "title": "뇌경색 진단받고도 보험금 2000만원 거절…'깜깜이 의료자문' 제동",
+   "url": "https://n.news.naver.com/mnews/article/421/0009371557?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-30 10:19",
+   "title": "상호금융, 예금 줄고 부실 쌓이고…자금조달·건전성 '이중고'",
+   "url": "https://n.news.naver.com/mnews/article/119/0003172042?sid=101"
+  },
+  {
+   "slot": "midmorning",
+   "sent_kst": "2026-12-30 10:19",
+   "title": "한투, 인수금융 1위 '쾌거'…NH증권·국민은행 '톱3' 올라 [리그테이블 2026]",
+   "url": "https://www.hankyung.com/article/202612298551r"
   }
  ],
- "updated_kst": "2026-12-30 06:29"
+ "updated_kst": "2026-12-30 10:19"
 }
