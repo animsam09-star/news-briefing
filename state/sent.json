@@ -1812,7 +1812,127 @@
    "sent_kst": "2027-01-01 14:51",
    "title": "‘시총 미달’ 상폐 유예 종목들, 4일부터 거래 재개…주의할 점은 [코주부]",
    "url": "https://n.news.naver.com/mnews/article/011/0004698690?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2027-01-01 21:41",
+   "title": "\"올해는 주택공급 전격전\"…홍지선 국토장관 \"착공과 입주 이어지도록 할 것\"",
+   "url": "https://n.news.naver.com/mnews/article/448/0000661008?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2027-01-01 21:41",
+   "title": "\"전세사고 주택·미분양 아파트도 임대로 활용\"…정부, 공적임대주택 확대한다",
+   "url": "https://n.news.naver.com/mnews/article/448/0000661026?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2027-01-01 21:41",
+   "title": "새해부터 달라지는 부동산 과세 정책",
+   "url": "https://n.news.naver.com/mnews/article/001/0016531661?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2027-01-01 21:41",
+   "title": "[단독] 두달만에 8천만원→3억원…경기도 '주먹구구 재초환' 대혼란",
+   "url": "https://www.mk.co.kr/article/12247860"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2027-01-01 21:41",
+   "title": "[단독] 175억 고지서, 우편함에 덜렁 꽂고 끝…법적분쟁 빌미준 구청",
+   "url": "https://www.mk.co.kr/article/12247857"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2027-01-01 21:41",
+   "title": "천정부지로 뛰는 재건축 비용 … 강남 은마, 가구당 9억 필요",
+   "url": "https://www.mk.co.kr/article/12247843"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2027-01-01 21:41",
+   "title": "\"잠실 리센츠도 1위 뺏겼다\" 서울 7개구 대장 아파트 바뀌었다 [부동산360]",
+   "url": "https://n.news.naver.com/mnews/article/016/0002744245?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2027-01-01 21:41",
+   "title": "서울 아파트 평균 월세 100만원 미만 자치구 사라졌다… 최고 월세는 한남동 4000만원",
+   "url": "https://www.kmib.co.kr/article/20270101500296"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2027-01-01 21:41",
+   "title": "서울 강서에 청년주택 450가구 들어선다…특화주택 3307가구 공급",
+   "url": "https://n.news.naver.com/mnews/article/448/0000661027?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2027-01-01 21:41",
+   "title": "국평이라더니 씨가 말랐다…새 아파트 기다리던 사람들 '한숨'",
+   "url": "https://www.hankyung.com/article/2027010151701"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2027-01-01 21:41",
+   "title": "새마을금고, 출자 1년 미만 회원도 주담대 허용… 연초 가계대출 숨통",
+   "url": "https://n.news.naver.com/mnews/article/022/0004187518?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2027-01-01 21:41",
+   "title": "새해 대출 문턱 낮추는 은행들…KB·하나, 대출 제한 완화",
+   "url": "https://n.news.naver.com/mnews/article/448/0000661019?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2027-01-01 21:41",
+   "title": "[2027년 달라지는 금융] 햇살론 이자 절반 환급…저신용자에 연 4.5% 긴급대출",
+   "url": "https://n.news.naver.com/mnews/article/123/0002397297?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2027-01-01 21:41",
+   "title": "[단독] 주주 편에 서겠다더니…주총 안건 10건 중 9건꼴 찬성",
+   "url": "https://www.hankyung.com/article/202612224642r"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2027-01-01 21:41",
+   "title": "[주末머니]해약환급금 규제 완화…진짜 보험 수혜주는",
+   "url": "https://view.asiae.co.kr/article/2026123015522797457"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2027-01-01 21:41",
+   "title": "BNK금융, 2027년 상반기 정기인사…산업금융·미래성장 실행력 강화",
+   "url": "https://n.news.naver.com/mnews/article/123/0002397301?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2027-01-01 21:41",
+   "title": "조직 새단장한 4대 은행…새해엔 '포용·비이자·AI·보안'",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053947?sid=101"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2027-01-01 21:41",
+   "title": "두나무 합병 무산에 '불똥' … 미래에셋, 8000억 묶일 판",
+   "url": "https://www.mk.co.kr/article/12247790"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2027-01-01 21:41",
+   "title": "여권 신청도, 계좌 개설도 막혔다… AI 해킹에 유럽 일상 마비",
+   "url": "https://n.news.naver.com/mnews/article/023/0004018769?sid=104"
+  },
+  {
+   "slot": "evening",
+   "sent_kst": "2027-01-01 21:41",
+   "title": "깜빡한 실손보험금 1조 찾아준다…키즈풀 사고도 보험으로",
+   "url": "https://www.sedaily.com/article/20133279?ref=naver"
   }
  ],
- "updated_kst": "2027-01-01 14:51"
+ "updated_kst": "2027-01-01 21:41"
 }
